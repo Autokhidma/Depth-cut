@@ -22,7 +22,7 @@
   <a href="#what-it-does">What it does</a> ·
   <a href="#looks">Looks</a> ·
   <a href="#requirements">Requirements</a> ·
-  <a href="docs/media/showreel.mp4"><b>Watch the showreel</b></a>
+  <a href="docs/media/showreel.mp4?raw=true"><b>Download the showreel</b></a> (33 s, with sound)
 </p>
 
 <table>
