@@ -1,0 +1,17 @@
+{
+  "name": "depth-cut",
+  "description": "DepthCut: a professional short-form video editor that runs inside Claude.",
+  "owner": {
+    "name": "Autokhidma",
+    "url": "https://github.com/Autokhidma"
+  },
+  "plugins": [
+    {
+      "name": "depthcut",
+      "source": "./plugins/depthcut",
+      "description": "Give Claude an mp4 and get a finished Reel, TikTok or Short: words behind the speaker, 21 looks, 552 transitions, 52 effects, 693 free sounds, captions in Darija, French and English.",
+      "category": "design",
+      "keywords": ["video", "reels", "shorts", "captions", "motion-graphics", "editing"]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+ "about": "Software, automation and AI demos. Dark interface, connected nodes with moving sparks, terminal, chat, counters.",
+ "theme": {
+  "accent": "#FF6D5A",
+  "second": "#6D5EF7",
+  "glow": "#FF8F6B",
+  "light": "#F4F5FA",
+  "bgA": "#0B0D14",
+  "bgB": "#1C1836"
+ },
+ "fonts": {
+  "word": "grotesk",
+  "lead": "light",
+  "accent": "italic"
+ },
+ "grade": "dark",
+ "vignette": 0.3,
+ "grain": 0.35,
+ "camera": {
+  "from": 1,
+  "to": 1.05
+ },
+ "layers": {
+  "word": {
+   "letters": "rise"
+  }
+ }
+}

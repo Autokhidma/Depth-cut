@@ -1,0 +1,49 @@
+{
+ "about": "Fashion and beauty talking head. The big word takes the colour of the clothes: italic line above a heavy didone word behind the head, one thin gold line, a tiny coloured full stop.",
+ "theme": {
+  "accent": "#5B2A4F",
+  "second": "#1F3FA8",
+  "glow": "#D8B36A",
+  "light": "#FFFFFF",
+  "dark": "#17131A",
+  "paper": "#F1ECE6"
+ },
+ "fonts": {
+  "word": "didone",
+  "lead": "italic",
+  "accent": "italic",
+  "caption": "light",
+  "arabic": "amiri"
+ },
+ "grade": "clean",
+ "flash": false,
+ "vignette": 0.12,
+ "grain": 0.25,
+ "captions": "soft",
+ "camera": {
+  "from": 1.02,
+  "to": 1.07,
+  "focus": "head"
+ },
+ "layers": {
+  "stack": {
+   "gap": -0.1,
+   "letters": "reveal",
+   "color": "accent"
+  },
+  "word": {
+   "letters": "rise",
+   "stretch": 1
+  },
+  "captions": {
+   "highlight": "glow"
+  }
+ },
+ "sfx": {
+  "stack": "soft",
+  "word": "soft",
+  "ring": "shimmer",
+  "marks": null
+ },
+ "ui": "light"
+}

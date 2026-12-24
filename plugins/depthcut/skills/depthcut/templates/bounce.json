@@ -1,0 +1,113 @@
+{
+ "style": "bounce",
+ "clips": [
+  "main"
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.2,
+   "layers": [
+    {
+     "type": "word",
+     "text": "Editing",
+     "lead2": "changed",
+     "lead": "AI",
+     "at": 0.1,
+     "color": "accent"
+    },
+    {
+     "type": "comment",
+     "text": "Nobody edits like this.",
+     "w": 0.5,
+     "x": 0.69,
+     "y": 0.62,
+     "at": 0.5,
+     "depth": "front"
+    },
+    {
+     "type": "search",
+     "text": "edit my reel",
+     "y": 0.8,
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.4,
+   "transition": "gl:WhipPan",
+   "layers": [
+    {
+     "type": "word",
+     "text": "Basics",
+     "lead": "it only did the",
+     "at": 0.1,
+     "color": "second"
+    },
+    {
+     "type": "strip",
+     "mode": "film",
+     "images": [
+      "photos/1.jpg",
+      "photos/2.jpg",
+      "photos/3.jpg"
+     ],
+     "y": 0.74,
+     "at": 0.5,
+     "depth": "front",
+     "w": 0.22
+    }
+   ]
+  },
+  {
+   "start": 4.4,
+   "end": 6.6,
+   "transition": "flash",
+   "layers": [
+    {
+     "type": "word",
+     "text": "Now",
+     "lead": "watch this",
+     "at": 0.1,
+     "color": "glow",
+     "in": "slam"
+    },
+    {
+     "type": "checklist",
+     "items": [
+      "Words behind you",
+      "Floating objects",
+      "Sound on every hit"
+     ],
+     "y": 0.74,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 8.8,
+   "transition": "WhipTilt",
+   "layers": [
+    {
+     "type": "arc",
+     "text": "comment EDIT",
+     "size": 120,
+     "at": 0.1
+    },
+    {
+     "type": "pill",
+     "text": "Link in DM",
+     "icon": "send",
+     "y": 0.76,
+     "at": 0.8
+    },
+    {
+     "type": "ribbon",
+     "at": 0.4
+    }
+   ]
+  }
+ ]
+}

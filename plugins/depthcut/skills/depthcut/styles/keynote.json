@@ -1,0 +1,40 @@
+{
+ "about": "Product launch look. Black, one soft drifting light, small calm centred words, glass panels, perspective devices. Lots of empty space.",
+ "theme": {
+  "accent": "#4C8DFF",
+  "second": "#7A5CFF",
+  "glow": "#8FB8FF",
+  "light": "#F5F6F8",
+  "dark": "#050507",
+  "paper": "#F5F5F7"
+ },
+ "fonts": {
+  "word": "grotesk",
+  "lead": "light",
+  "accent": "light",
+  "caption": "grotesk"
+ },
+ "vignette": 0.15,
+ "grain": 0.2,
+ "captions": "soft",
+ "camera": {
+  "from": 1,
+  "to": 1.03
+ },
+ "layers": {
+  "stack": {
+   "letters": "blur"
+  },
+  "word": {
+   "letters": "rise",
+   "color": "light"
+  }
+ },
+ "sfx": {
+  "stack": "soft",
+  "word": "soft",
+  "device": "deep",
+  "tile": "shimmer",
+  "orb": "shimmer"
+ }
+}

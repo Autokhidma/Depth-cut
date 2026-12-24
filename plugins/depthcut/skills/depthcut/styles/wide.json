@@ -1,0 +1,28 @@
+{
+ "about": "Editorial podcast poster. Extended type plus handwriting, one hero object, light beams, near-black room.",
+ "theme": {
+  "accent": "#E9E6DF",
+  "second": "#C79A4B",
+  "glow": "#FFFFFF",
+  "light": "#F3F1EC"
+ },
+ "fonts": {
+  "word": "wide",
+  "lead": "hand",
+  "accent": "hand"
+ },
+ "case": "upper",
+ "grade": "dark",
+ "vignette": 0.4,
+ "grain": 0.5,
+ "camera": {
+  "from": 1,
+  "to": 1.04
+ },
+ "layers": {
+  "word": {
+   "color": "chrome",
+   "letters": "slide"
+  }
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "style": "vox",
+ "step": 0,
+ "vignette": 0.15,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 1.8,
+   "bg": {
+    "type": "solid",
+    "color": "#EFECE6"
+   },
+   "layers": [
+    {
+     "type": "wall",
+     "text": "STOP",
+     "rows": 7,
+     "rotate": -32,
+     "color": "#D7262B",
+     "color2": "#D7262B"
+    }
+   ]
+  },
+  {
+   "start": 1.8,
+   "end": 3.4,
+   "transition": "zoom",
+   "bg": {
+    "type": "solid",
+    "color": "#D7262B"
+   },
+   "layers": [
+    {
+     "type": "word",
+     "text": "scrolling",
+     "font": "grotesk",
+     "case": "lower",
+     "y": 0.45,
+     "color": "#FFFFFF",
+     "at": 0.05,
+     "letters": "type",
+     "stretch": 1
+    }
+   ]
+  },
+  {
+   "start": 3.4,
+   "end": 5.2,
+   "transition": "whip",
+   "transitionOptions": {
+    "dir": "left"
+   },
+   "bg": {
+    "type": "solid",
+    "color": "#111318"
+   },
+   "layers": [
+    {
+     "type": "word",
+     "text": "one",
+     "y": 0.27,
+     "color": "#FFFFFF",
+     "at": 0.05,
+     "width": 0.6
+    },
+    {
+     "type": "word",
+     "text": "idea",
+     "y": 0.52,
+     "color": "#F2B632",
+     "at": 0.3,
+     "width": 0.75
+    },
+    {
+     "type": "word",
+     "text": "per beat",
+     "y": 0.76,
+     "color": "#FFFFFF",
+     "at": 0.6,
+     "width": 0.8,
+     "sfx": "impact"
+    }
+   ]
+  },
+  {
+   "start": 5.2,
+   "end": 7,
+   "transition": "iris",
+   "bg": {
+    "type": "solid",
+    "color": "#F2B632"
+   },
+   "layers": [
+    {
+     "type": "arc",
+     "text": "make them stay",
+     "font": "grotesk",
+     "r": 0.36,
+     "size": 132,
+     "color": "#111318",
+     "extrude": false,
+     "at": 0.1,
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "type": "slab",
+     "text": "3s",
+     "case": "none",
+     "font": "grotesk",
+     "size": 420,
+     "y": 0.5,
+     "color": "#111318",
+     "side": "#8a6410",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "end": 8.8,
+   "transition": "flash",
+   "bg": {
+    "type": "void",
+    "glow": "#D7262B"
+   },
+   "layers": [
+    {
+     "type": "word",
+     "text": "Follow",
+     "y": 0.42,
+     "color": "chrome",
+     "shine": true,
+     "at": 0.1
+    },
+    {
+     "type": "script",
+     "text": "for part two",
+     "y": 0.6,
+     "color": "#FFFFFF",
+     "size": 150,
+     "at": 0.6
+    }
+   ]
+  }
+ ]
+}

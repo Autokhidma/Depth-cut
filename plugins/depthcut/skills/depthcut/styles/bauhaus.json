@@ -1,0 +1,50 @@
+{
+ "about": "Swiss poster. Light grey or black page, one violet circle or square, black and white cut-out, tight overlapping grotesk, giant blurred word leaving the frame.",
+ "theme": {
+  "accent": "#7A1FF0",
+  "second": "#111113",
+  "glow": "#B98CFF",
+  "light": "#FFFFFF",
+  "dark": "#0E0E10",
+  "paper": "#DAD8D6"
+ },
+ "fonts": {
+  "word": "grotesk",
+  "lead": "light",
+  "accent": "light",
+  "caption": "grotesk"
+ },
+ "ui": "light",
+ "vignette": 0.3,
+ "grain": 0.55,
+ "captions": "soft",
+ "camera": {
+  "from": 1,
+  "to": 1.05
+ },
+ "layers": {
+  "stack": {
+   "gap": -0.12,
+   "letters": "blur"
+  },
+  "image": {
+   "look": "mono"
+  },
+  "ghost": {
+   "blur": 7,
+   "color": "dark"
+  },
+  "disc": {
+   "color": "accent"
+  },
+  "marks": {
+   "color": "dark"
+  }
+ },
+ "sfx": {
+  "stack": "tap",
+  "ghost": null,
+  "disc": "soft",
+  "marks": null
+ }
+}

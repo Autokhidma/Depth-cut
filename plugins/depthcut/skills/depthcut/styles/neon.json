@@ -1,0 +1,47 @@
+{
+ "about": "Night studio podcast. Magenta or purple room, warm yellow neon words behind the head, pixel sparks, payment-style notifications, bar-code flicker cuts.",
+ "theme": {
+  "accent": "#FFB52E",
+  "second": "#8A1F6E",
+  "glow": "#FFC65A",
+  "light": "#FFF0C9",
+  "dark": "#140913",
+  "paper": "#F6EFE4"
+ },
+ "fonts": {
+  "word": "condensed",
+  "lead": "light",
+  "accent": "marker",
+  "caption": "grotesk",
+  "arabic": "lalezar"
+ },
+ "grade": "punch",
+ "flash": false,
+ "vignette": 0.35,
+ "grain": 0.3,
+ "captions": "soft",
+ "camera": {
+  "from": 1,
+  "to": 1.05,
+  "focus": "head"
+ },
+ "layers": {
+  "word": {
+   "color": "light",
+   "glow": 0.9,
+   "glowColor": "accent",
+   "letters": "rise",
+   "sparks": "pixels",
+   "stretch": 1.05
+  },
+  "stack": {
+   "glow": 0.8,
+   "glowColor": "accent"
+  }
+ },
+ "sfx": {
+  "word": "neon",
+  "stack": "neon",
+  "notify": "cash"
+ }
+}

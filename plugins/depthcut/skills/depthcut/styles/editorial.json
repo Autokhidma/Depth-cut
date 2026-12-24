@@ -1,0 +1,62 @@
+{
+ "about": "Magazine page. Cream paper, black and white pictures with one kept colour, serif lead line over a heavy grotesk key word, thin corner marks. Calm and expensive.",
+ "theme": {
+  "accent": "#A31621",
+  "second": "#1D3B36",
+  "glow": "#D9A441",
+  "light": "#1C1916",
+  "dark": "#1C1916",
+  "paper": "#EFE9DD"
+ },
+ "fonts": {
+  "word": "black",
+  "lead": "roman",
+  "accent": "romanitalic",
+  "caption": "roman",
+  "arabic": "amiri"
+ },
+ "ui": "light",
+ "vignette": 0.12,
+ "grain": 0.4,
+ "captions": "soft",
+ "camera": {
+  "from": 1,
+  "to": 1.035
+ },
+ "layers": {
+  "stack": {
+   "letters": "blur",
+   "color": "dark"
+  },
+  "word": {
+   "letters": "rise",
+   "leadColor": "dark"
+  },
+  "script": {
+   "color": "accent"
+  },
+  "text": {
+   "color": "dark"
+  },
+  "image": {
+   "look": "spot"
+  },
+  "marks": {
+   "color": "dark"
+  },
+  "arrow": {
+   "color": "dark"
+  },
+  "captions": {
+   "highlight": "glow"
+  }
+ },
+ "sfx": {
+  "stack": "tap",
+  "marks": null,
+  "cover": "paper",
+  "note": "paper",
+  "flick": "shutter",
+  "ghost": null
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "style": "product",
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.4,
+   "bg": {
+    "type": "studio"
+   },
+   "layers": [
+    {
+     "type": "word",
+     "text": "BOLD",
+     "y": 0.2,
+     "at": 0.1
+    },
+    {
+     "type": "object3d",
+     "src": "product",
+     "w": 0.95,
+     "y": 0.52,
+     "at": 0,
+     "spin": 0.16,
+     "in": "rise"
+    },
+    {
+     "type": "script",
+     "text": "and it floats",
+     "y": 0.8,
+     "color": "#111318",
+     "size": 130,
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "start": 2.4,
+   "end": 4.8,
+   "transition": "carrier",
+   "transitionOptions": {
+    "image": "cutouts/product.png",
+    "size": 0.4
+   },
+   "bg": {
+    "type": "gradient",
+    "colors": [
+     "#FF7A1A",
+     "#C22F0C"
+    ]
+   },
+   "layers": [
+    {
+     "type": "beam",
+     "px": 0.5,
+     "py": 1.02,
+     "angle": -90,
+     "spread": 50,
+     "color": "#FFD9A8",
+     "soft": 0.05
+    },
+    {
+     "type": "object3d",
+     "src": "product",
+     "w": 0.9,
+     "y": 0.5,
+     "spin": -0.14,
+     "at": 0.1
+    },
+    {
+     "type": "callout",
+     "px": 0.4,
+     "py": 0.44,
+     "dx": -0.08,
+     "dy": -0.16,
+     "text": "Steel body",
+     "icon": "shield-check",
+     "at": 0.5
+    },
+    {
+     "type": "callout",
+     "px": 0.6,
+     "py": 0.58,
+     "dx": 0.1,
+     "dy": 0.14,
+     "text": "12 h cold",
+     "icon": "sun",
+     "at": 0.95
+    }
+   ]
+  },
+  {
+   "start": 4.8,
+   "end": 7.2,
+   "transition": "zoom",
+   "bg": {
+    "type": "void",
+    "glow": "#FF7A1A"
+   },
+   "layers": [
+    {
+     "type": "slab",
+     "text": "24H",
+     "y": 0.24,
+     "size": 430,
+     "color": "chrome",
+     "side": "#3a3d44",
+     "at": 0.1,
+     "thick": 120
+    },
+    {
+     "type": "object3d",
+     "src": "product",
+     "w": 0.78,
+     "y": 0.58,
+     "angle": 40,
+     "at": 0.2
+    },
+    {
+     "type": "ring",
+     "rx": 0.42,
+     "ry": 0.1,
+     "y": 0.72,
+     "color": "#FF9A4A",
+     "sweep": 250,
+     "spin": 1.6,
+     "dot": true,
+     "glow": 1,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "start": 7.2,
+   "end": 9.4,
+   "transition": "flash",
+   "bg": {
+    "type": "studio"
+   },
+   "layers": [
+    {
+     "type": "counter",
+     "to": 4900,
+     "suffix": " DZD",
+     "from": 9900,
+     "y": 0.22,
+     "time": 0.9,
+     "at": 0.1,
+     "color": "#111318"
+    },
+    {
+     "type": "object3d",
+     "src": "product",
+     "w": 0.72,
+     "y": 0.52,
+     "at": 0.1
+    },
+    {
+     "type": "pill",
+     "text": "Order in DM",
+     "icon": "shopping-bag",
+     "bg": "#111318",
+     "color": "#ffffff",
+     "y": 0.78,
+     "at": 0.8
+    }
+   ]
+  }
+ ]
+}

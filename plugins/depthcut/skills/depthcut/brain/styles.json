@@ -1,0 +1,737 @@
+{
+ "luxe": {
+  "play": "talkinghead",
+  "kinds": [
+   "talk",
+   "agent",
+   "place"
+  ],
+  "topics": [
+   "property",
+   "luxury",
+   "money"
+  ],
+  "energy": [
+   0.25,
+   0.75
+  ],
+  "room": "any",
+  "type": "Big lowercase grotesk behind the head, light lead-in, italic serif echo",
+  "captions": "soft",
+  "tr": [
+   "WhipTilt",
+   "streak",
+   "gl:DefocusBlur",
+   "WhipPan"
+  ],
+  "music": [
+   "luxe",
+   96
+  ],
+  "sfx": [
+   "thud",
+   "shimmer",
+   "whoosh"
+  ],
+  "why": "dark graded room, bright person, glowing ribbon"
+ },
+ "bounce": {
+  "play": "talkinghead",
+  "kinds": [
+   "talk",
+   "montage",
+   "food"
+  ],
+  "topics": [
+   "lifestyle",
+   "tips",
+   "education"
+  ],
+  "energy": [
+   0.6,
+   1
+  ],
+  "room": "bright",
+  "type": "Rounded-feel grotesk that changes colour every beat",
+  "captions": "pop",
+  "tr": [
+   "WhipPan",
+   "flash",
+   "WhipTilt",
+   "streak"
+  ],
+  "music": [
+   "drive",
+   118
+  ],
+  "sfx": [
+   "pop",
+   "bubble",
+   "swipe"
+  ],
+  "why": "playful colours for a lively voice"
+ },
+ "noir": {
+  "play": "podcast",
+  "kinds": [
+   "talk",
+   "interview"
+  ],
+  "topics": [
+   "money",
+   "motivation",
+   "story"
+  ],
+  "energy": [
+   0.2,
+   0.7
+  ],
+  "room": "dark",
+  "type": "Tall chrome capitals, caps captions",
+  "captions": "caps",
+  "tr": [
+   "gl:DefocusBlur",
+   "cut",
+   "LightStreaks",
+   "flash"
+  ],
+  "music": [
+   "dark",
+   84
+  ],
+  "sfx": [
+   "thud",
+   "deep",
+   "boom"
+  ],
+  "why": "metal type on a dark room gives authority"
+ },
+ "violet": {
+  "play": "talkinghead",
+  "kinds": [
+   "talk",
+   "screen"
+  ],
+  "topics": [
+   "tech",
+   "ai",
+   "business"
+  ],
+  "energy": [
+   0.45,
+   0.9
+  ],
+  "room": "any",
+  "type": "Grotesk with violet glow",
+  "captions": "mix",
+  "tr": [
+   "streak",
+   "CrossZoom",
+   "WhipTilt",
+   "iris"
+  ],
+  "music": [
+   "drive",
+   108
+  ],
+  "sfx": [
+   "pop",
+   "shimmer",
+   "swipe"
+  ],
+  "why": "modern app feeling"
+ },
+ "orbit": {
+  "play": "talkinghead",
+  "kinds": [
+   "talk"
+  ],
+  "topics": [
+   "education",
+   "health",
+   "business"
+  ],
+  "energy": [
+   0.4,
+   0.85
+  ],
+  "room": "any",
+  "type": "Words bent around the head",
+  "captions": "pop",
+  "tr": [
+   "WhipPan",
+   "CrossZoom",
+   "WhipTilt",
+   "flash"
+  ],
+  "music": [
+   "drive",
+   110
+  ],
+  "sfx": [
+   "whoosh",
+   "pop"
+  ],
+  "why": "speaker in a circle with objects orbiting"
+ },
+ "wide": {
+  "play": "podcast",
+  "kinds": [
+   "interview"
+  ],
+  "topics": [
+   "story",
+   "business"
+  ],
+  "energy": [
+   0.2,
+   0.7
+  ],
+  "room": "any",
+  "type": "Extended capitals and handwriting in the empty wall",
+  "captions": "caps",
+  "tr": [
+   "carrier",
+   "cut",
+   "PosterPaste"
+  ],
+  "music": [
+   "warm",
+   88
+  ],
+  "sfx": [
+   "thud",
+   "paper"
+  ],
+  "why": "wide two-person frames have empty wall to write on"
+ },
+ "vox": {
+  "play": "vox",
+  "kinds": [
+   "explain",
+   "talk",
+   "words"
+  ],
+  "topics": [
+   "education",
+   "history",
+   "news"
+  ],
+  "energy": [
+   0.4,
+   0.8
+  ],
+  "room": "any",
+  "type": "Condensed red capitals on paper",
+  "captions": "pop",
+  "tr": [
+   "tear",
+   "PaperTear",
+   "zoom",
+   "whip"
+  ],
+  "music": [
+   "drive",
+   104
+  ],
+  "sfx": [
+   "paper",
+   "thud",
+   "pop"
+  ],
+  "why": "paper collage explains step by step"
+ },
+ "atlas": {
+  "play": "realestate",
+  "kinds": [
+   "place",
+   "explain"
+  ],
+  "topics": [
+   "property",
+   "travel",
+   "history"
+  ],
+  "energy": [
+   0.3,
+   0.7
+  ],
+  "room": "any",
+  "type": "Serif and handwriting on maps",
+  "captions": "mix",
+  "tr": [
+   "PaperTear",
+   "tear",
+   "PosterPaste",
+   "BookFlip"
+  ],
+  "music": [
+   "warm",
+   92
+  ],
+  "sfx": [
+   "paper",
+   "click"
+  ],
+  "why": "places, maps and routes"
+ },
+ "mono": {
+  "play": "type",
+  "kinds": [
+   "words",
+   "explain"
+  ],
+  "topics": [
+   "education",
+   "design"
+  ],
+  "energy": [
+   0.4,
+   0.9
+  ],
+  "room": "any",
+  "type": "Halftone black and white with one colour",
+  "captions": "caps",
+  "tr": [
+   "flash",
+   "cut",
+   "PosterPaste"
+  ],
+  "music": [
+   "drive",
+   112
+  ],
+  "sfx": [
+   "thud",
+   "shutter"
+  ],
+  "why": "poster energy with no footage"
+ },
+ "night": {
+  "play": "music",
+  "kinds": [
+   "montage",
+   "dance"
+  ],
+  "topics": [
+   "mood",
+   "automotive",
+   "travel"
+  ],
+  "energy": [
+   0.4,
+   1
+  ],
+  "room": "dark",
+  "type": "Almost no text",
+  "captions": "caps",
+  "tr": [
+   "flash",
+   "FilmBurn",
+   "LightStreaks",
+   "cut"
+  ],
+  "music": [
+   "dark",
+   124
+  ],
+  "sfx": [
+   "boom",
+   "whoosh"
+  ],
+  "why": "cuts on the beat, blue night grade"
+ },
+ "appetite": {
+  "play": "food",
+  "kinds": [
+   "food"
+  ],
+  "topics": [
+   "food"
+  ],
+  "energy": [
+   0.4,
+   1
+  ],
+  "room": "any",
+  "type": "Fat condensed capitals in warm colours",
+  "captions": "pop",
+  "tr": [
+   "HoneyDrip",
+   "LiquidFill",
+   "WhipTilt",
+   "GooeyWipe"
+  ],
+  "music": [
+   "warm",
+   112
+  ],
+  "sfx": [
+   "pop",
+   "thud",
+   "swipe"
+  ],
+  "why": "warm, saturated and juicy"
+ },
+ "flow": {
+  "play": "saas",
+  "kinds": [
+   "screen",
+   "explain"
+  ],
+  "topics": [
+   "tech",
+   "ai",
+   "business"
+  ],
+  "energy": [
+   0.4,
+   0.8
+  ],
+  "room": "any",
+  "type": "Clean grotesk with glass interface",
+  "captions": "mix",
+  "tr": [
+   "GlitchDisplace",
+   "streak",
+   "zoom",
+   "ReededGlass"
+  ],
+  "music": [
+   "drive",
+   106
+  ],
+  "sfx": [
+   "click",
+   "typing",
+   "bubble"
+  ],
+  "why": "interface cards and nodes explain a system"
+ },
+ "product": {
+  "play": "product",
+  "kinds": [
+   "product"
+  ],
+  "topics": [
+   "product",
+   "beauty"
+  ],
+  "energy": [
+   0.3,
+   0.8
+  ],
+  "room": "any",
+  "type": "Light grotesk around the object",
+  "captions": "soft",
+  "tr": [
+   "CrossZoom",
+   "streak",
+   "gl:DefocusBlur"
+  ],
+  "music": [
+   "luxe",
+   100
+  ],
+  "sfx": [
+   "deep",
+   "shimmer"
+  ],
+  "why": "the object is the hero"
+ },
+ "editorial": {
+  "play": "editorial",
+  "kinds": [
+   "story",
+   "explain",
+   "talk",
+   "place",
+   "montage",
+   "product",
+   "food"
+  ],
+  "topics": [
+   "story",
+   "history",
+   "fashion",
+   "luxury",
+   "brand"
+  ],
+  "energy": [
+   0.15,
+   0.6
+  ],
+  "room": "any",
+  "type": "Georgia-like serif line above heavy black grotesk, one word in a colour box",
+  "captions": "soft",
+  "tr": [
+   "burst",
+   "pan",
+   "defocus",
+   "negative",
+   "fill"
+  ],
+  "music": [
+   "warm",
+   86
+  ],
+  "sfx": [
+   "tap",
+   "paper",
+   "shutter"
+  ],
+  "why": "magazine page: black and white pictures, one kept colour"
+ },
+ "keynote": {
+  "play": "keynote",
+  "kinds": [
+   "screen",
+   "explain",
+   "product",
+   "words"
+  ],
+  "topics": [
+   "tech",
+   "ai",
+   "product",
+   "business"
+  ],
+  "energy": [
+   0.15,
+   0.6
+  ],
+  "room": "any",
+  "type": "Small centred light grotesk, lots of space",
+  "captions": "soft",
+  "tr": [
+   "defocus",
+   "gl:DefocusBlur",
+   "CrossZoom"
+  ],
+  "music": [
+   "luxe",
+   92
+  ],
+  "sfx": [
+   "soft",
+   "deep",
+   "shimmer"
+  ],
+  "why": "calm launch-film feeling with devices and one light"
+ },
+ "bauhaus": {
+  "play": "editorial",
+  "kinds": [
+   "words",
+   "explain",
+   "story"
+  ],
+  "topics": [
+   "design",
+   "education",
+   "motivation",
+   "brand"
+  ],
+  "energy": [
+   0.4,
+   0.85
+  ],
+  "room": "any",
+  "type": "Tight overlapping grotesk with a giant blurred word",
+  "captions": "soft",
+  "tr": [
+   "pan",
+   "defocus",
+   "negative",
+   "burst"
+  ],
+  "music": [
+   "dark",
+   104
+  ],
+  "sfx": [
+   "tap",
+   "soft"
+  ],
+  "why": "Swiss poster with one violet shape and cut-outs"
+ },
+ "couture": {
+  "play": "talkinghead",
+  "kinds": [
+   "talk",
+   "agent"
+  ],
+  "topics": [
+   "fashion",
+   "beauty",
+   "luxury",
+   "brand"
+  ],
+  "energy": [
+   0.2,
+   0.65
+  ],
+  "room": "bright",
+  "type": "Italic line over a heavy didone word in the colour of the clothes",
+  "captions": "soft",
+  "tr": [
+   "leak",
+   "defocus",
+   "pan"
+  ],
+  "music": [
+   "luxe",
+   98
+  ],
+  "sfx": [
+   "soft",
+   "shimmer"
+  ],
+  "why": "the words borrow the colour of what the person wears"
+ },
+ "documentary": {
+  "play": "documentary",
+  "kinds": [
+   "story",
+   "place",
+   "explain",
+   "montage"
+  ],
+  "topics": [
+   "history",
+   "story",
+   "travel",
+   "news"
+  ],
+  "energy": [
+   0,
+   0.5
+  ],
+  "room": "any",
+  "type": "Widely spaced Roman capitals",
+  "captions": "soft",
+  "tr": [
+   "defocus",
+   "burst",
+   "FilmBurn",
+   "cut"
+  ],
+  "music": [
+   "dark",
+   72
+  ],
+  "sfx": [
+   "boom",
+   "drone",
+   "deep"
+  ],
+  "why": "slow, dark and serious"
+ },
+ "press": {
+  "play": "interview",
+  "kinds": [
+   "interview",
+   "talk",
+   "agent"
+  ],
+  "topics": [
+   "news",
+   "story",
+   "health",
+   "business",
+   "motivation"
+  ],
+  "energy": [
+   0.15,
+   0.7
+  ],
+  "room": "any",
+  "type": "Small light captions word by word, one phrase in a colour box",
+  "captions": "soft",
+  "tr": [
+   "cut",
+   "leak",
+   "defocus"
+  ],
+  "music": [
+   "warm",
+   80
+  ],
+  "sfx": [
+   "tap",
+   "swipe"
+  ],
+  "why": "the speaker carries it, graphics stay quiet"
+ },
+ "neon": {
+  "play": "podcast",
+  "kinds": [
+   "talk",
+   "interview"
+  ],
+  "topics": [
+   "money",
+   "business",
+   "tech",
+   "motivation"
+  ],
+  "energy": [
+   0.55,
+   1
+  ],
+  "room": "dark",
+  "type": "Condensed neon capitals, pixel sparks",
+  "captions": "soft",
+  "tr": [
+   "blinds",
+   "flash",
+   "WhipPan"
+  ],
+  "music": [
+   "drive",
+   116
+  ],
+  "sfx": [
+   "neon",
+   "cash",
+   "flicker"
+  ],
+  "why": "coloured night room and a fast speaker"
+ },
+ "tonal": {
+  "play": "talkinghead",
+  "kinds": [
+   "talk",
+   "agent",
+   "montage"
+  ],
+  "topics": [
+   "brand",
+   "lifestyle",
+   "beauty",
+   "property"
+  ],
+  "energy": [
+   0.4,
+   0.85
+  ],
+  "room": "bright",
+  "type": "Heavy italic behind the head in a colour taken from the room",
+  "captions": "soft",
+  "tr": [
+   "blocks",
+   "leak",
+   "pan"
+  ],
+  "music": [
+   "warm",
+   106
+  ],
+  "sfx": [
+   "tap",
+   "pop",
+   "glitch"
+  ],
+  "why": "one room, one colour, very branded"
+ }
+}

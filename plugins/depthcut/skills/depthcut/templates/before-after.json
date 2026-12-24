@@ -1,0 +1,121 @@
+{
+ "style": "flow",
+ "theme": {
+  "accent": "#3D7BFF",
+  "second": "#7B4DFF"
+ },
+ "scenes": [
+  {
+   "start": 0,
+   "end": 3.4,
+   "bg": {
+    "type": "reeded"
+   },
+   "layers": [
+    {
+     "type": "comment",
+     "text": "Paste a real comment here",
+     "y": 0.125,
+     "w": 0.74,
+     "at": 0,
+     "depth": "front"
+    },
+    {
+     "type": "word",
+     "text": "WATCH THIS",
+     "font": "condensed",
+     "case": "upper",
+     "color": "chrome",
+     "y": 0.235,
+     "at": 0.3,
+     "size": 250
+    },
+    {
+     "type": "video",
+     "clip": "before",
+     "label": "BEFORE",
+     "mono": true,
+     "w": 0.36,
+     "x": 0.24,
+     "y": 0.55,
+     "rotate": -5,
+     "at": 0.4
+    },
+    {
+     "type": "video",
+     "clip": "after",
+     "label": "AFTER",
+     "w": 0.52,
+     "x": 0.67,
+     "y": 0.55,
+     "rotate": 2,
+     "at": 0.6
+    },
+    {
+     "type": "timeline",
+     "y": 0.875,
+     "at": 0.9,
+     "time": 2.4
+    },
+    {
+     "type": "cursor",
+     "path": [
+      [
+       0,
+       0.9,
+       0.95
+      ],
+      [
+       0.8,
+       0.6,
+       0.7
+      ],
+      [
+       1.4,
+       0.72,
+       0.52
+      ],
+      [
+       2.4,
+       0.4,
+       0.6
+      ]
+     ],
+     "click": [
+      1.4
+     ],
+     "label": "edit",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "start": 3.4,
+   "end": 6.2,
+   "transition": "streak",
+   "bg": {
+    "type": "reeded"
+   },
+   "layers": [
+    {
+     "type": "video",
+     "clip": "before",
+     "wipe": "after",
+     "mono": false,
+     "w": 0.78,
+     "y": 0.5,
+     "at": 0,
+     "in": "none",
+     "wipeAt": 0.5
+    },
+    {
+     "type": "pill",
+     "text": "Same clip. New edit.",
+     "icon": "sparkles",
+     "y": 0.82,
+     "at": 0.8
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "style": "tonal",
+ "clips": [
+  "main"
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.2,
+   "enter": {
+    "type": "lights",
+    "color": "glow"
+   },
+   "layers": [
+    {
+     "type": "word",
+     "text": "Studio",
+     "lead": "welcome to the",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.6,
+   "transition": "blocks",
+   "layers": [
+    {
+     "type": "word",
+     "text": "MAKERS",
+     "at": 0.1
+    },
+    {
+     "type": "tagcard",
+     "src": "photos/4.jpg",
+     "w": 0.32,
+     "x": 0.22,
+     "y": 0.72,
+     "rotate": -6,
+     "tag": "@maya",
+     "at": 0.35,
+     "depth": "front"
+    },
+    {
+     "type": "tagcard",
+     "src": "photos/2.jpg",
+     "w": 0.3,
+     "x": 0.8,
+     "y": 0.74,
+     "rotate": 5,
+     "icon": "play",
+     "at": 0.6,
+     "depth": "front"
+    }
+   ]
+  },
+  {
+   "start": 4.6,
+   "end": 6.8,
+   "transition": "leak",
+   "bg": {
+    "type": "clouds",
+    "colors": [
+     "#c98a66",
+     "#f6e4d4",
+     "#fffaf4"
+    ]
+   },
+   "layers": [
+    {
+     "type": "stack",
+     "y": 0.16,
+     "at": 0.2,
+     "lines": [
+      {
+       "text": "right now we're",
+       "size": 66,
+       "color": "dark"
+      },
+      {
+       "text": "hiring",
+       "size": 210,
+       "at": 0.35,
+       "color": "accent"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

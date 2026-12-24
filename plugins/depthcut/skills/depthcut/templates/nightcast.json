@@ -1,0 +1,98 @@
+{
+ "style": "neon",
+ "clips": [
+  "main"
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2,
+   "grade": "dark",
+   "enter": "focus",
+   "layers": [
+    {
+     "type": "word",
+     "text": "CLIENTS",
+     "lead": "how do you get",
+     "at": 0.1
+    },
+    {
+     "type": "pill",
+     "text": "as an editor",
+     "y": 0.7,
+     "at": 0.7,
+     "bg": "glow",
+     "color": "#2a1200"
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "end": 3.8,
+   "transition": "blinds",
+   "grade": "dark",
+   "layers": [
+    {
+     "type": "word",
+     "text": "WELL",
+     "at": 0.05
+    },
+    {
+     "type": "stack",
+     "y": 0.72,
+     "at": 0.5,
+     "lines": [
+      {
+       "text": "here's the system",
+       "size": 72
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 3.8,
+   "end": 6.2,
+   "transition": "flash",
+   "grade": "dark",
+   "layers": [
+    {
+     "type": "notify",
+     "title": "Payment (example)",
+     "text": "You received 2 000 DA",
+     "icon": "wallet",
+     "y": 0.62,
+     "at": 0.2
+    },
+    {
+     "type": "notify",
+     "title": "Payment (example)",
+     "text": "You received 4 500 DA",
+     "icon": "wallet",
+     "y": 0.73,
+     "at": 0.6
+    },
+    {
+     "type": "tagcard",
+     "src": "photos/2.jpg",
+     "w": 0.28,
+     "x": 0.2,
+     "y": 0.24,
+     "rotate": -7,
+     "tag": "@work",
+     "at": 0.4
+    },
+    {
+     "type": "tagcard",
+     "src": "photos/4.jpg",
+     "w": 0.28,
+     "x": 0.81,
+     "y": 0.24,
+     "rotate": 6,
+     "at": 0.55,
+     "icon": "play"
+    }
+   ]
+  }
+ ]
+}

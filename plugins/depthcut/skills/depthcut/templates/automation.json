@@ -1,0 +1,217 @@
+{
+ "style": "flow",
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.4,
+   "bg": {
+    "type": "void"
+   },
+   "layers": [
+    {
+     "type": "word",
+     "text": "47 DMs",
+     "lead": "you wake up to",
+     "y": 0.24,
+     "at": 0.1
+    },
+    {
+     "type": "notify",
+     "title": "Instagram",
+     "text": "How much is this one?",
+     "icon": "message-circle",
+     "y": 0.46,
+     "at": 0.4,
+     "in": "drop"
+    },
+    {
+     "type": "notify",
+     "title": "Instagram",
+     "text": "Do you deliver to Oran?",
+     "icon": "message-circle",
+     "y": 0.58,
+     "at": 0.75,
+     "in": "drop"
+    },
+    {
+     "type": "notify",
+     "title": "Instagram",
+     "text": "Hello?? Anyone there?",
+     "icon": "message-circle",
+     "y": 0.7,
+     "at": 1.1,
+     "in": "drop"
+    }
+   ]
+  },
+  {
+   "start": 2.4,
+   "end": 5.6,
+   "transition": "zoom",
+   "bg": {
+    "type": "grid",
+    "color": "#0D0F17",
+    "line": "rgba(255,255,255,.05)"
+   },
+   "layers": [
+    {
+     "type": "word",
+     "text": "one workflow",
+     "lead": "so I built",
+     "y": 0.17,
+     "at": 0.1
+    },
+    {
+     "type": "nodes",
+     "step": 0.36,
+     "points": [
+      {
+       "x": 0.5,
+       "y": 0.32,
+       "icon": "message-circle",
+       "label": "New DM",
+       "side": "right"
+      },
+      {
+       "x": 0.5,
+       "y": 0.46,
+       "icon": "bot",
+       "label": "AI agent",
+       "side": "right",
+       "color": "#6D5EF7"
+      },
+      {
+       "x": 0.22,
+       "y": 0.62,
+       "icon": "database",
+       "label": "Products"
+      },
+      {
+       "x": 0.5,
+       "y": 0.62,
+       "icon": "calendar",
+       "label": "Booking"
+      },
+      {
+       "x": 0.78,
+       "y": 0.62,
+       "icon": "send",
+       "label": "Reply"
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "start": 5.6,
+   "end": 8,
+   "transition": "gl:GlitchDisplace",
+   "transitionTime": 0.4,
+   "bg": {
+    "type": "void",
+    "glow": "second"
+   },
+   "layers": [
+    {
+     "type": "chat",
+     "title": "AI agent",
+     "icon": "bot",
+     "messages": [
+      {
+       "text": "Do you deliver to Oran?"
+      },
+      {
+       "me": true,
+       "text": "Yes, tomorrow. 600 DA. Want me to book it?"
+      },
+      {
+       "text": "Yes please"
+      }
+     ],
+     "y": 0.4,
+     "at": 0.1
+    },
+    {
+     "type": "timer",
+     "from": 0,
+     "to": 4,
+     "time": 1.4,
+     "y": 0.72,
+     "at": 0.5
+    },
+    {
+     "type": "script",
+     "text": "answered in 4 seconds",
+     "y": 0.81,
+     "size": 96,
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "end": 10.4,
+   "transition": "streak",
+   "bg": {
+    "type": "void"
+   },
+   "layers": [
+    {
+     "type": "counter",
+     "to": 312,
+     "label": "orders handled this month",
+     "y": 0.26,
+     "at": 0.1
+    },
+    {
+     "type": "chart",
+     "title": "Orders",
+     "values": [
+      20,
+      34,
+      31,
+      58,
+      80,
+      112
+     ],
+     "labels": [
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+     ],
+     "y": 0.54,
+     "at": 0.3
+    },
+    {
+     "type": "pill",
+     "text": "Comment AGENT",
+     "icon": "zap",
+     "y": 0.76,
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}

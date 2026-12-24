@@ -1,0 +1,129 @@
+{
+ "style": "noir",
+ "clips": [
+  "main"
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.4,
+   "layers": [
+    {
+     "type": "word",
+     "text": "Exactly",
+     "at": 0.1,
+     "shine": true
+    },
+    {
+     "type": "script",
+     "text": "how I handle it",
+     "y": 0.7,
+     "size": 130,
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "start": 2.4,
+   "end": 4.8,
+   "transition": "gl:DefocusBlur",
+   "layers": [
+    {
+     "type": "word",
+     "text": "Sales",
+     "at": 0.1
+    },
+    {
+     "type": "chart",
+     "title": "Close rate",
+     "values": [
+      8,
+      14,
+      12,
+      22,
+      31
+     ],
+     "w": 0.7,
+     "h": 0.19,
+     "y": 0.74,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "start": 4.8,
+   "end": 7.4,
+   "transition": "LightStreaks",
+   "bg": {
+    "type": "reeded",
+    "colors": [
+     "#1d2a38",
+     "#0c141d"
+    ],
+    "color": "#07090d"
+   },
+   "person": {
+    "hide": true
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "YOU HAVE TO LEARN",
+     "size": 46,
+     "font": "body",
+     "y": 0.14
+    },
+    {
+     "type": "nodes",
+     "points": [
+      {
+       "x": 0.58,
+       "y": 0.27,
+       "label": "Listen",
+       "side": "left"
+      },
+      {
+       "x": 0.36,
+       "y": 0.44,
+       "label": "Use it",
+       "side": "right"
+      },
+      {
+       "x": 0.62,
+       "y": 0.61,
+       "label": "Close",
+       "side": "left"
+      }
+     ],
+     "at": 0.2,
+     "step": 0.5
+    }
+   ]
+  },
+  {
+   "start": 7.4,
+   "end": 9.6,
+   "transition": "flash",
+   "camera": {
+    "punch": [
+     0.9
+    ]
+   },
+   "layers": [
+    {
+     "type": "word",
+     "text": "Close",
+     "at": 0.1,
+     "in": "slam"
+    },
+    {
+     "type": "pill",
+     "text": "Full episode in bio",
+     "icon": "play",
+     "y": 0.76,
+     "at": 0.8
+    }
+   ]
+  }
+ ]
+}

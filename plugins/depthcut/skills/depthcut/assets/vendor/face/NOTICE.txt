@@ -1,0 +1,1 @@
+Face detector: mtcnn-runtime 1.0.0 (https://github.com/SAKURA-CAT/mtcnn-runtime), Apache-2.0, unmodified.

@@ -1,0 +1,82 @@
+{
+ "style": "wide",
+ "clips": [
+  "wide",
+  "main"
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.2,
+   "clip": "wide",
+   "layers": [
+    {
+     "type": "word",
+     "text": "BET",
+     "y": 0.24,
+     "at": 0.05
+    },
+    {
+     "type": "script",
+     "text": "you didn't know",
+     "y": 0.33,
+     "size": 170,
+     "at": 0.4,
+     "depth": "behind"
+    }
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.6,
+   "transition": "carrier",
+   "transitionOptions": {
+    "image": "cutouts/hero.png",
+    "size": 0.5,
+    "angle": -90
+   },
+   "clip": "wide",
+   "bg": {
+    "type": "studio"
+   },
+   "layers": [
+    {
+     "type": "word",
+     "text": "THIS",
+     "y": 0.22,
+     "color": "#C79A4B",
+     "at": 0.4
+    },
+    {
+     "type": "object3d",
+     "src": "boombox",
+     "w": 0.62,
+     "y": 0.42,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "start": 4.6,
+   "end": 7,
+   "transition": "flash",
+   "clip": "main",
+   "in": 0,
+   "layers": [
+    {
+     "type": "word",
+     "text": "GOOD",
+     "at": 0.1
+    },
+    {
+     "type": "script",
+     "text": "pretty",
+     "y": 0.1,
+     "size": 190,
+     "at": 0.3,
+     "depth": "behind"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "about": "Streaming documentary. Dark, letterboxed, widely spaced Roman capitals, slow parallax past objects, one gold year or name, low hits.",
+ "theme": {
+  "accent": "#C99A4B",
+  "second": "#1A1410",
+  "glow": "#E6C88C",
+  "light": "#EFE6D6",
+  "dark": "#0B0908",
+  "paper": "#D9CBB0"
+ },
+ "fonts": {
+  "word": "capitals",
+  "lead": "capitals",
+  "accent": "capitals",
+  "caption": "roman",
+  "arabic": "amiri"
+ },
+ "grade": "documentary",
+ "vignette": 0.5,
+ "grain": 0.8,
+ "captions": "soft",
+ "camera": {
+  "from": 1,
+  "to": 1.09
+ },
+ "layers": {
+  "stack": {
+   "letters": "fade"
+  },
+  "word": {
+   "letters": "none",
+   "stretch": 1,
+   "width": 0.8,
+   "in": "blur",
+   "color": "light"
+  },
+  "image": {
+   "look": "mono"
+  },
+  "counter": {
+   "font": "capitals",
+   "sep": ""
+  }
+ },
+ "sfx": {
+  "stack": "boom",
+  "word": "boom",
+  "cover": "paper",
+  "image": "deep",
+  "marks": null
+ }
+}

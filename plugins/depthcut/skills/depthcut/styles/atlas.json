@@ -1,0 +1,45 @@
+{
+ "about": "Property story on paper. Cream, navy serif, maps, torn photos, labels with leader lines.",
+ "theme": {
+  "accent": "#2C4F86",
+  "second": "#8FB8DE",
+  "glow": "#E3B04B",
+  "light": "#22324C",
+  "paper": "#EFE4D3",
+  "dark": "#22324C"
+ },
+ "fonts": {
+  "word": "elegant",
+  "lead": "elegant",
+  "accent": "elegant"
+ },
+ "step": 15,
+ "vignette": 0.16,
+ "grain": 0.45,
+ "ui": "light",
+ "camera": {
+  "from": 1,
+  "to": 1.05
+ },
+ "layers": {
+  "word": {
+   "leadColor": "dark",
+   "tailColor": "dark"
+  },
+  "image": {
+   "sticker": 10
+  },
+  "script": {
+   "color": "dark"
+  },
+  "text": {
+   "color": "dark"
+  },
+  "disc": {
+   "torn": true
+  },
+  "callout": {
+   "color": "accent"
+  }
+ }
+}

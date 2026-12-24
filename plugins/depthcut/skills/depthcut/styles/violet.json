@@ -1,0 +1,33 @@
+{
+ "about": "Coach / marketing explainer. Purple glow, glass cards, pill labels, italic serif key words, full-screen diagrams between shots.",
+ "theme": {
+  "accent": "#8B5CF6",
+  "second": "#3B1E7A",
+  "glow": "#A78BFA",
+  "light": "#FFFFFF",
+  "bgA": "#0D0620",
+  "bgB": "#3A1A86"
+ },
+ "fonts": {
+  "word": "grotesk",
+  "lead": "light",
+  "accent": "playfair"
+ },
+ "grade": "dark",
+ "vignette": 0.35,
+ "grain": 0.45,
+ "camera": {
+  "from": 1,
+  "to": 1.06,
+  "focus": "head"
+ },
+ "person": {
+  "backlight": "glow",
+  "backlightAlpha": 0.35
+ },
+ "layers": {
+  "ribbon": {
+   "color": "glow"
+  }
+ }
+}

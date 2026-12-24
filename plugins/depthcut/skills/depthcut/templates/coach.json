@@ -1,0 +1,141 @@
+{
+ "style": "violet",
+ "clips": [
+  "main"
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.4,
+   "layers": [
+    {
+     "type": "word",
+     "text": "funnel",
+     "lead": "a marketing",
+     "at": 0.1
+    },
+    {
+     "type": "pill",
+     "text": "Step by step",
+     "icon": "sparkles",
+     "y": 0.68,
+     "at": 0.5
+    },
+    {
+     "type": "script",
+     "text": "guides people",
+     "y": 0.77,
+     "size": 130,
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "start": 2.4,
+   "end": 5,
+   "transition": "streak",
+   "bg": {
+    "type": "gradient"
+   },
+   "person": {
+    "hide": true
+   },
+   "overlay": "dust",
+   "layers": [
+    {
+     "type": "script",
+     "text": "three phases",
+     "y": 0.17,
+     "size": 170,
+     "at": 0.1
+    },
+    {
+     "type": "nodes",
+     "points": [
+      {
+       "x": 0.28,
+       "y": 0.34,
+       "icon": "eye",
+       "label": "Attention",
+       "side": "right"
+      },
+      {
+       "x": 0.62,
+       "y": 0.5,
+       "icon": "heart",
+       "label": "Trust",
+       "side": "right"
+      },
+      {
+       "x": 0.32,
+       "y": 0.66,
+       "icon": "credit-card",
+       "label": "Offer",
+       "side": "right"
+      }
+     ],
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "end": 7.4,
+   "transition": "CrossZoom",
+   "layers": [
+    {
+     "type": "word",
+     "text": "+212%",
+     "lead": "sales went",
+     "at": 0.1
+    },
+    {
+     "type": "chart",
+     "title": "Sales",
+     "values": [
+      12,
+      18,
+      16,
+      30,
+      44,
+      61
+     ],
+     "w": 0.74,
+     "h": 0.2,
+     "y": 0.74,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "start": 7.4,
+   "end": 9.4,
+   "transition": "iris",
+   "person": {
+    "circle": {
+     "r": 0.36,
+     "color": "accent"
+    }
+   },
+   "bg": {
+    "type": "gradient"
+   },
+   "layers": [
+    {
+     "type": "script",
+     "text": "want the map?",
+     "y": 0.16,
+     "size": 150,
+     "at": 0.1
+    },
+    {
+     "type": "pill",
+     "text": "Comment MAP",
+     "icon": "map",
+     "y": 0.78,
+     "at": 0.6
+    }
+   ]
+  }
+ ]
+}

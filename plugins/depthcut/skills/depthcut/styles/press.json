@@ -1,0 +1,44 @@
+{
+ "about": "Interview clips. Speaker graded dark, small lowercase captions word by word, one phrase in a colour box, white cut-away cards with one picture.",
+ "theme": {
+  "accent": "#1F7DB8",
+  "second": "#0E2D44",
+  "glow": "#4CB3EE",
+  "light": "#FFFFFF",
+  "dark": "#101114",
+  "paper": "#FBFBFA"
+ },
+ "fonts": {
+  "word": "grotesk",
+  "lead": "light",
+  "accent": "bolditalic",
+  "caption": "light"
+ },
+ "grade": "interview",
+ "ui": "light",
+ "vignette": 0.3,
+ "grain": 0.3,
+ "captions": "soft",
+ "camera": {
+  "from": 1,
+  "to": 1.05,
+  "focus": "head"
+ },
+ "layers": {
+  "stack": {
+   "gap": -0.06
+  },
+  "word": {
+   "letters": "rise"
+  },
+  "captions": {
+   "highlight": "glow"
+  }
+ },
+ "sfx": {
+  "stack": "tap",
+  "word": "tap",
+  "nameplate": "swipe",
+  "quote": "typing"
+ }
+}

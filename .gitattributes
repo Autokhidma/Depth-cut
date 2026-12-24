@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.ogg binary
+*.woff2 binary
+*.ttf binary
+*.npy binary
+*.npz binary
+*.webp binary
+*.jpg binary
+*.png binary
+*.mp4 binary
+plugins/depthcut/skills/depthcut/assets/vendor/** linguist-vendored

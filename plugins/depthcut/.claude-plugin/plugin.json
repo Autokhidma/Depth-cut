@@ -1,0 +1,26 @@
+{
+  "name": "depthcut",
+  "version": "4.0.0",
+  "description": "Professional short-form video editor. Give it an mp4: it studies the clip, asks 10 strategic questions, cuts it, and builds the edit with words behind the speaker, 21 looks, 550+ transitions, 52 effects and 693 free sounds. Darija, French and English, clips from long videos, two-speaker switching, hook versions, covers and a preview page.",
+  "author": {
+    "name": "Autokhidma",
+    "url": "https://github.com/Autokhidma"
+  },
+  "keywords": [
+    "arabic",
+    "captions",
+    "clips",
+    "darija",
+    "editing",
+    "hooks",
+    "motion-graphics",
+    "podcast",
+    "real-estate",
+    "reels",
+    "sound-effects",
+    "talking-head",
+    "video"
+  ],
+  "homepage": "https://github.com/Autokhidma/Depth-cut",
+  "repository": "https://github.com/Autokhidma/Depth-cut"
+}

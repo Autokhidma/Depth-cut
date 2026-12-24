@@ -1,0 +1,113 @@
+{
+ "style": "press",
+ "clips": [
+  "main"
+ ],
+ "words": "cut.words.json",
+ "marks": [
+  "orders",
+  "speed",
+  "order"
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.4,
+   "enter": "focus",
+   "overlay": "scrim",
+   "layers": [
+    {
+     "type": "nameplate",
+     "name": "First Last",
+     "role": "Role, company",
+     "y": 0.62,
+     "x": 0.36,
+     "at": 0.3
+    },
+    {
+     "type": "captions",
+     "y": 0.77
+    }
+   ]
+  },
+  {
+   "start": 2.4,
+   "end": 4.6,
+   "transition": "leak",
+   "bg": "paper",
+   "person": {
+    "hide": true
+   },
+   "layers": [
+    {
+     "type": "stack",
+     "y": 0.24,
+     "lines": [
+      {
+       "text": "we looked at",
+       "size": 62,
+       "color": "dark"
+      },
+      {
+       "text": "every message",
+       "size": 150,
+       "box": true,
+       "at": 0.3
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "photos/4.jpg",
+     "w": 0.66,
+     "y": 0.58,
+     "at": 0.35,
+     "frame": "round"
+    }
+   ]
+  },
+  {
+   "start": 4.6,
+   "end": 7,
+   "transition": "cut",
+   "overlay": "scrim",
+   "camera": {
+    "punch": [
+     1.1
+    ]
+   },
+   "layers": [
+    {
+     "type": "captions",
+     "y": 0.77
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "end": 9.6,
+   "transition": "defocus",
+   "bg": {
+    "type": "split",
+    "color": "#ffffff",
+    "panels": [
+     {
+      "clip": "main",
+      "sync": true,
+      "label": "The owner"
+     },
+     {
+      "src": "photos/2.jpg"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "captions",
+     "y": 0.52,
+     "look": "box"
+    }
+   ]
+  }
+ ]
+}

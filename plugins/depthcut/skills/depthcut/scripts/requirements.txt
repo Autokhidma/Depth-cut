@@ -1,0 +1,9 @@
+numpy
+scipy
+opencv-contrib-python-headless
+onnxruntime
+playwright
+sherpa-onnx
+faster-whisper
+# optional, only for cutting objects out of photos (cutout.py):
+# rembg

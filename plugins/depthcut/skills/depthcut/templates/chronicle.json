@@ -1,0 +1,174 @@
+{
+ "style": "documentary",
+ "clips": [
+  "main"
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 3,
+   "bg": {
+    "type": "photo3d",
+    "src": "photos/salon.jpg",
+    "move": "push",
+    "grade": "documentary"
+   },
+   "person": {
+    "hide": true
+   },
+   "overlay": [
+    "bars",
+    "dust"
+   ],
+   "layers": [
+    {
+     "type": "stack",
+     "y": 0.42,
+     "at": 0.3,
+     "lines": [
+      {
+       "text": "THE HOUSE",
+       "size": 150,
+       "font": "capitals"
+      },
+      {
+       "text": "by the water",
+       "size": 58,
+       "font": "roman",
+       "color": "glow",
+       "at": 0.8
+      }
+     ],
+     "width": 0.78
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "end": 6,
+   "transition": "defocus",
+   "bg": {
+    "type": "stage",
+    "glow": "glow"
+   },
+   "person": {
+    "hide": true
+   },
+   "overlay": "bars",
+   "layers": [
+    {
+     "type": "image",
+     "src": "cutouts/villa.png",
+     "w": 0.92,
+     "y": 0.56,
+     "look": "mono",
+     "drift": [
+      -0.02,
+      0
+     ]
+    },
+    {
+     "type": "counter",
+     "to": 1962,
+     "from": 1900,
+     "y": 0.27,
+     "at": 0.2,
+     "time": 1.4,
+     "color": "accent",
+     "size": 300
+    },
+    {
+     "type": "stack",
+     "y": 0.8,
+     "at": 1.7,
+     "lines": [
+      {
+       "text": "nobody lived here yet",
+       "font": "roman",
+       "size": 60
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "end": 8.6,
+   "transition": "FilmBurn",
+   "bg": {
+    "type": "solid",
+    "color": "#14100c"
+   },
+   "person": {
+    "hide": true
+   },
+   "overlay": [
+    "bars",
+    "dust"
+   ],
+   "layers": [
+    {
+     "type": "cover",
+     "kind": "newspaper",
+     "title": "The Evening Paper",
+     "head": "HOUSE FOUND",
+     "src": "photos/1.jpg",
+     "w": 0.66,
+     "y": 0.5,
+     "rotate": -3,
+     "grow": 0.03
+    }
+   ]
+  },
+  {
+   "start": 8.6,
+   "end": 11,
+   "transition": "burst",
+   "bg": {
+    "type": "photo",
+    "src": "photos/map.png",
+    "grade": "sepia"
+   },
+   "person": {
+    "hide": true
+   },
+   "overlay": "bars",
+   "layers": [
+    {
+     "type": "route",
+     "points": [
+      [
+       0.2,
+       0.7
+      ],
+      [
+       0.4,
+       0.55
+      ],
+      [
+       0.62,
+       0.48
+      ],
+      [
+       0.74,
+       0.36
+      ]
+     ]
+    },
+    {
+     "type": "stack",
+     "y": 0.74,
+     "at": 0.6,
+     "lines": [
+      {
+       "text": "SIX KILOMETRES",
+       "size": 92,
+       "font": "capitals",
+       "color": "dark"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

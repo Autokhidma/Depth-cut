@@ -1,0 +1,29 @@
+{
+ "about": "Bright, playful lifestyle. Semi see-through words that change colour on every beat, comment cards floating around.",
+ "theme": {
+  "accent": "#19B8B0",
+  "second": "#E4572E",
+  "glow": "#FFD166",
+  "light": "#FFFFFF"
+ },
+ "fonts": {
+  "word": "grotesk",
+  "lead": "light",
+  "accent": "grotesk",
+  "arabic": "lalezar"
+ },
+ "grade": "punch",
+ "flash": true,
+ "vignette": 0.18,
+ "grain": 0.25,
+ "camera": {
+  "from": 1,
+  "to": 1.04
+ },
+ "layers": {
+  "word": {
+   "alpha": 0.9,
+   "letters": "rise"
+  }
+ }
+}

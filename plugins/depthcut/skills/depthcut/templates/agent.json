@@ -1,0 +1,135 @@
+{
+ "style": "luxe",
+ "clips": [
+  "main"
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.4,
+   "layers": [
+    {
+     "type": "word",
+     "text": "villa",
+     "lead": "inside this",
+     "lead2": "by the sea",
+     "at": 0.1
+    },
+    {
+     "type": "strip",
+     "mode": "orbit",
+     "images": [
+      "photos/1.jpg",
+      "photos/2.jpg",
+      "photos/3.jpg",
+      "photos/4.jpg"
+     ],
+     "at": 0.35
+    },
+    {
+     "type": "ribbon",
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "start": 2.4,
+   "end": 4.8,
+   "transition": "WhipTilt",
+   "camera": {
+    "from": 1.02,
+    "to": 1.06
+   },
+   "layers": [
+    {
+     "type": "word",
+     "text": "sea view",
+     "lead": "every room has a",
+     "at": 0.15
+    },
+    {
+     "type": "specs",
+     "items": [
+      {
+       "icon": "bed",
+       "value": "4",
+       "label": "beds"
+      },
+      {
+       "icon": "bath",
+       "value": "3",
+       "label": "baths"
+      },
+      {
+       "icon": "maximize",
+       "value": "320",
+       "label": "m²"
+      }
+     ],
+     "y": 0.76,
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "start": 4.8,
+   "end": 7.2,
+   "transition": "streak",
+   "layers": [
+    {
+     "type": "counter",
+     "to": 48500000,
+     "suffix": " DZD",
+     "at": 0.15,
+     "time": 1.1
+    },
+    {
+     "type": "chat",
+     "title": "New buyer",
+     "messages": [
+      {
+       "text": "Is it still available?"
+      },
+      {
+       "me": true,
+       "text": "Yes, visit at 5 pm?"
+      }
+     ],
+     "w": 0.66,
+     "y": 0.72,
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "start": 7.2,
+   "end": 9.6,
+   "transition": "WhipPan",
+   "camera": {
+    "shake": [
+     0.3
+    ]
+   },
+   "layers": [
+    {
+     "type": "word",
+     "text": "visit",
+     "lead": "book your",
+     "at": 0.15,
+     "in": "slam"
+    },
+    {
+     "type": "pill",
+     "text": "Send \"VILLA\" in DM",
+     "icon": "send",
+     "y": 0.74,
+     "at": 0.8
+    },
+    {
+     "type": "ribbon",
+     "at": 0.4
+    }
+   ]
+  }
+ ]
+}

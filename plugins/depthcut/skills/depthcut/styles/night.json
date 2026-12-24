@@ -1,0 +1,42 @@
+{
+ "about": "Music-driven montage. Cuts on the beat, small see-through words, chrome script accents, night grade.",
+ "theme": {
+  "accent": "#7DB7F5",
+  "second": "#20304A",
+  "glow": "#A8D4FF",
+  "light": "#F4F6FA"
+ },
+ "fonts": {
+  "word": "grotesk",
+  "lead": "light",
+  "accent": "luxe"
+ },
+ "case": "lower",
+ "grade": "night",
+ "vignette": 0.4,
+ "grain": 0.7,
+ "camera": {
+  "from": 1.02,
+  "to": 1.1
+ },
+ "layers": {
+  "word": {
+   "width": 0.5,
+   "color": "#FFFFFF",
+   "blend": "difference",
+   "shadow": 0
+  },
+  "script": {
+   "color": {
+    "gradient": [
+     "#D8ECFF",
+     "#5B9BE6"
+    ]
+   },
+   "size": 260
+  }
+ },
+ "sfx": {
+  "word": null
+ }
+}

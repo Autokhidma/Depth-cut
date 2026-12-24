@@ -1,0 +1,174 @@
+{
+ "style": "appetite",
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.2,
+   "bg": {
+    "type": "gradient"
+   },
+   "layers": [
+    {
+     "type": "word",
+     "text": "Crunchy",
+     "y": 0.24,
+     "at": 0.1,
+     "color": "light"
+    },
+    {
+     "type": "object3d",
+     "src": "dish",
+     "w": 1.0,
+     "y": 0.54,
+     "at": 0,
+     "spin": 0.12,
+     "in": "drop"
+    },
+    {
+     "type": "script",
+     "text": "yes, that good",
+     "y": 0.8,
+     "size": 150,
+     "at": 0.8
+    },
+    {
+     "type": "particles",
+     "kind": "confetti",
+     "colors": [
+      "#FFC23C",
+      "#FFF6E6",
+      "#8BC34A"
+     ],
+     "count": 40,
+     "at": 0.25,
+     "depth": "front"
+    }
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.6,
+   "transition": "HoneyDrip",
+   "bg": {
+    "type": "paper"
+   },
+   "layers": [
+    {
+     "type": "wall",
+     "text": "FRESH",
+     "color": "#FF5A1F",
+     "color2": "#FFC23C",
+     "rows": 6,
+     "rotate": -8,
+     "alpha": 0.95
+    },
+    {
+     "type": "image",
+     "src": "cutouts/dish.png",
+     "w": 0.8,
+     "sticker": 18,
+     "y": 0.5,
+     "at": 0.2
+    },
+    {
+     "type": "callout",
+     "px": 0.36,
+     "py": 0.44,
+     "dx": -0.02,
+     "dy": -0.17,
+     "text": "Ripe today",
+     "icon": "leaf",
+     "at": 0.7
+    },
+    {
+     "type": "callout",
+     "px": 0.6,
+     "py": 0.56,
+     "dx": 0.08,
+     "dy": 0.16,
+     "text": "Olive oil",
+     "icon": "sparkles",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "start": 4.6,
+   "end": 6.8,
+   "transition": "WhipTilt",
+   "bg": {
+    "type": "gradient",
+    "colors": [
+     "#2A0F07",
+     "#7A1E0E"
+    ]
+   },
+   "overlay": [
+    "dust"
+   ],
+   "layers": [
+    {
+     "type": "word",
+     "text": "450 DA",
+     "lead": "only",
+     "y": 0.25,
+     "color": "glow",
+     "at": 0.1,
+     "in": "slam"
+    },
+    {
+     "type": "object3d",
+     "src": "dish",
+     "w": 0.85,
+     "y": 0.58,
+     "angle": 20,
+     "at": 0.05
+    },
+    {
+     "type": "ribbon",
+     "y": 0.66,
+     "color": "#FFC23C",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "start": 6.8,
+   "end": 9,
+   "transition": "zoom",
+   "bg": {
+    "type": "gradient"
+   },
+   "layers": [
+    {
+     "type": "word",
+     "text": "Hungry?",
+     "y": 0.24,
+     "at": 0.1
+    },
+    {
+     "type": "object3d",
+     "src": "dish",
+     "w": 0.7,
+     "y": 0.52,
+     "at": 0.1
+    },
+    {
+     "type": "notify",
+     "title": "New order",
+     "text": "Table 4 · 2 dishes",
+     "icon": "chef-hat",
+     "y": 0.72,
+     "at": 0.5
+    },
+    {
+     "type": "pill",
+     "text": "Order now",
+     "icon": "phone",
+     "y": 0.8,
+     "at": 0.9
+    }
+   ]
+  }
+ ]
+}

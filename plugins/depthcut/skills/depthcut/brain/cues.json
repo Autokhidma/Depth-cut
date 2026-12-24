@@ -1,0 +1,594 @@
+[
+ {
+  "idea": "time",
+  "words": [
+   "time",
+   "hour",
+   "minute",
+   "second",
+   "day",
+   "week",
+   "month",
+   "year",
+   "late",
+   "wait",
+   "deadline",
+   "temps",
+   "heure",
+   "seconde",
+   "jour",
+   "semaine",
+   "mois",
+   "année",
+   "attend",
+   "وقت",
+   "ساعة",
+   "دقيقة",
+   "يوم",
+   "أسبوع",
+   "ثانية",
+   "ثواني",
+   "نهار",
+   "سمانة"
+  ],
+  "show": [
+   "dial",
+   "timer",
+   "counter"
+  ],
+  "icon": "clock",
+  "sfx": "clock"
+ },
+ {
+  "idea": "money",
+  "words": [
+   "money",
+   "price",
+   "pay",
+   "paid",
+   "cost",
+   "dollar",
+   "euro",
+   "dinar",
+   "revenue",
+   "profit",
+   "sale",
+   "sell",
+   "sold",
+   "rich",
+   "cash",
+   "budget",
+   "argent",
+   "prix",
+   "payer",
+   "coût",
+   "vend",
+   "chiffre",
+   "revenu",
+   "مال",
+   "سعر",
+   "دفع",
+   "بيع",
+   "ربح",
+   "دينار",
+   "دراهم",
+   "سومة",
+   "مليون"
+  ],
+  "show": [
+   "counter",
+   "notify",
+   "chart"
+  ],
+  "icon": "banknote",
+  "sfx": "cash"
+ },
+ {
+  "idea": "message",
+  "words": [
+   "message",
+   "dm",
+   "chat",
+   "reply",
+   "replies",
+   "answer",
+   "respond",
+   "whatsapp",
+   "instagram",
+   "inbox",
+   "comment",
+   "text",
+   "réponse",
+   "répond",
+   "رسالة",
+   "رسائل",
+   "رد",
+   "انستغرام",
+   "ميساج",
+   "مسج",
+   "واتساب"
+  ],
+  "show": [
+   "chat",
+   "notify",
+   "comment"
+  ],
+  "icon": "message-circle",
+  "sfx": "notify"
+ },
+ {
+  "idea": "order",
+  "words": [
+   "order",
+   "book",
+   "reserv",
+   "appointment",
+   "delivery",
+   "commande",
+   "réserv",
+   "rendez",
+   "livraison",
+   "طلب",
+   "حجز",
+   "موعد",
+   "كوموند",
+   "طلبية"
+  ],
+  "show": [
+   "notify",
+   "checklist",
+   "note"
+  ],
+  "icon": "shopping-bag",
+  "sfx": "notify"
+ },
+ {
+  "idea": "growth",
+  "words": [
+   "grow",
+   "growth",
+   "increase",
+   "double",
+   "triple",
+   "results",
+   "views",
+   "followers",
+   "million",
+   "thousand",
+   "augment",
+   "croissance",
+   "résultat",
+   "vues",
+   "abonné",
+   "نمو",
+   "زيادة",
+   "نتائج",
+   "مشاهد",
+   "يزيد",
+   "يكبر",
+   "زادت",
+   "طلعت"
+  ],
+  "show": [
+   "chart",
+   "counter"
+  ],
+  "icon": "trending-up",
+  "sfx": "riser"
+ },
+ {
+  "idea": "loss",
+  "words": [
+   "lose",
+   "lost",
+   "losing",
+   "drop",
+   "fail",
+   "problem",
+   "mistake",
+   "wrong",
+   "stuck",
+   "perd",
+   "échec",
+   "problème",
+   "erreur",
+   "خسر",
+   "تخسر",
+   "مشكلة",
+   "خطأ",
+   "خسارة",
+   "ضيع"
+  ],
+  "show": [
+   "stack-strike",
+   "chart",
+   "fx-negative"
+  ],
+  "icon": "triangle-alert",
+  "sfx": "impact"
+ },
+ {
+  "idea": "steps",
+  "words": [
+   "first",
+   "second",
+   "third",
+   "step",
+   "process",
+   "then",
+   "finally",
+   "system",
+   "method",
+   "premier",
+   "deuxième",
+   "étape",
+   "ensuite",
+   "système",
+   "أولا",
+   "ثانيا",
+   "خطوة",
+   "نظام",
+   "أول",
+   "مرحلة"
+  ],
+  "show": [
+   "nodes",
+   "steps",
+   "checklist"
+  ],
+  "icon": "list-checks",
+  "sfx": "click"
+ },
+ {
+  "idea": "place",
+  "words": [
+   "street",
+   "city",
+   "area",
+   "location",
+   "near",
+   "map",
+   "villa",
+   "house",
+   "apartment",
+   "beach",
+   "algeria",
+   "algiers",
+   "quartier",
+   "ville",
+   "maison",
+   "appartement",
+   "شارع",
+   "مدينة",
+   "بيت",
+   "شقة",
+   "تلمسان",
+   "بلاصة",
+   "حانوت",
+   "محل",
+   "عنوان"
+  ],
+  "show": [
+   "nav",
+   "callout",
+   "photo3d"
+  ],
+  "icon": "map-pin",
+  "sfx": "thud"
+ },
+ {
+  "idea": "people",
+  "words": [
+   "people",
+   "client",
+   "customer",
+   "team",
+   "family",
+   "owner",
+   "staff",
+   "audience",
+   "gens",
+   "équipe",
+   "famille",
+   "propriétaire",
+   "زبون",
+   "عميل",
+   "ناس",
+   "عائلة",
+   "فريق",
+   "كليان",
+   "زبائن"
+  ],
+  "show": [
+   "tagcard",
+   "strip",
+   "mosaic"
+  ],
+  "icon": "users",
+  "sfx": "pop"
+ },
+ {
+  "idea": "phone",
+  "words": [
+   "phone",
+   "app",
+   "screen",
+   "website",
+   "online",
+   "download",
+   "téléphone",
+   "écran",
+   "site",
+   "هاتف",
+   "تطبيق",
+   "موقع",
+   "تيليفون",
+   "بورتابل"
+  ],
+  "show": [
+   "device",
+   "cursor"
+  ],
+  "icon": "smartphone",
+  "sfx": "vibrate"
+ },
+ {
+  "idea": "ai",
+  "words": [
+   "ai",
+   "automation",
+   "automate",
+   "robot",
+   "bot",
+   "claude",
+   "agent",
+   "workflow",
+   "code",
+   "software",
+   "ia",
+   "automatis",
+   "ذكاء",
+   "أتمتة",
+   "روبو",
+   "أوتوماتيك"
+  ],
+  "show": [
+   "tile",
+   "nodes",
+   "code"
+  ],
+  "icon": "bot",
+  "sfx": "typing"
+ },
+ {
+  "idea": "idea",
+  "words": [
+   "idea",
+   "think",
+   "brain",
+   "mind",
+   "learn",
+   "know",
+   "secret",
+   "truth",
+   "idée",
+   "pense",
+   "cerveau",
+   "apprend",
+   "vérité",
+   "فكرة",
+   "عقل",
+   "تعلم",
+   "سر"
+  ],
+  "show": [
+   "orb",
+   "pagelock",
+   "image"
+  ],
+  "icon": "lightbulb",
+  "sfx": "shimmer"
+ },
+ {
+  "idea": "food",
+  "words": [
+   "food",
+   "eat",
+   "dinner",
+   "lunch",
+   "kitchen",
+   "restaurant",
+   "menu",
+   "pizza",
+   "burger",
+   "coffee",
+   "manger",
+   "dîner",
+   "cuisine",
+   "café",
+   "أكل",
+   "عشاء",
+   "مطبخ",
+   "مطعم",
+   "مطاعم",
+   "قهوة",
+   "ماكلة",
+   "كوزينة"
+  ],
+  "show": [
+   "image",
+   "strip",
+   "tagcard"
+  ],
+  "icon": "utensils",
+  "sfx": "dishes"
+ },
+ {
+  "idea": "health",
+  "words": [
+   "health",
+   "body",
+   "sleep",
+   "pain",
+   "doctor",
+   "stress",
+   "santé",
+   "corps",
+   "dort",
+   "douleur",
+   "médecin",
+   "صحة",
+   "جسم",
+   "نوم",
+   "ألم",
+   "طبيب"
+  ],
+  "show": [
+   "callout",
+   "orb",
+   "image"
+  ],
+  "icon": "heart-pulse",
+  "sfx": "heartbeat"
+ },
+ {
+  "idea": "fast",
+  "words": [
+   "fast",
+   "quick",
+   "speed",
+   "instant",
+   "now",
+   "rapide",
+   "vite",
+   "vitesse",
+   "سريع",
+   "سرعة",
+   "الآن",
+   "بالخف",
+   "فيسع"
+  ],
+  "show": [
+   "flick",
+   "counter",
+   "fx-burst"
+  ],
+  "icon": "zap",
+  "sfx": "swipe"
+ },
+ {
+  "idea": "night",
+  "words": [
+   "night",
+   "midnight",
+   "dark",
+   "nuit",
+   "soir",
+   "ليل",
+   "الليل",
+   "راقد"
+  ],
+  "show": [
+   "fx-dark",
+   "dial"
+  ],
+  "icon": "moon",
+  "sfx": "drone"
+ },
+ {
+  "idea": "film",
+  "words": [
+   "video",
+   "camera",
+   "film",
+   "shoot",
+   "edit",
+   "reel",
+   "content",
+   "vidéo",
+   "caméra",
+   "montage",
+   "contenu",
+   "فيديو",
+   "كاميرا",
+   "تصوير",
+   "محتوى"
+  ],
+  "show": [
+   "timeline",
+   "device",
+   "video"
+  ],
+  "icon": "video",
+  "sfx": "shutter"
+ },
+ {
+  "idea": "choice",
+  "words": [
+   "or",
+   "versus",
+   "choose",
+   "better",
+   "worse",
+   "compare",
+   "choisi",
+   "mieux",
+   "pire",
+   "اختيار",
+   "أفضل",
+   "خير"
+  ],
+  "show": [
+   "split",
+   "sides"
+  ],
+  "icon": "scale",
+  "sfx": "toggle"
+ },
+ {
+  "idea": "quote",
+  "words": [
+   "said",
+   "told",
+   "says",
+   "quote",
+   "dit",
+   "قال",
+   "قالي"
+  ],
+  "show": [
+   "quote",
+   "comment"
+  ],
+  "icon": "quote",
+  "sfx": "typing"
+ },
+ {
+  "idea": "no",
+  "words": [
+   "no",
+   "not",
+   "never",
+   "stop",
+   "don't",
+   "without",
+   "jamais",
+   "pas",
+   "arrête",
+   "sans",
+   "لا",
+   "أبدا",
+   "بدون",
+   "توقف",
+   "ماكاش",
+   "ماتديرش",
+   "ممنوع"
+  ],
+  "show": [
+   "stack-strike",
+   "fx-negative"
+  ],
+  "icon": "ban",
+  "sfx": "impact"
+ }
+]

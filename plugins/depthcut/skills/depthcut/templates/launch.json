@@ -1,0 +1,140 @@
+{
+ "style": "keynote",
+ "clips": [
+  "main"
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.2,
+   "bg": {
+    "type": "aurora"
+   },
+   "person": {
+    "hide": true
+   },
+   "layers": [
+    {
+     "type": "stack",
+     "y": 0.48,
+     "lines": [
+      {
+       "text": "It answers",
+       "size": 90
+      },
+      {
+       "text": "in five seconds.",
+       "size": 120,
+       "font": "grotesk",
+       "at": 0.45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 2.2,
+   "end": 4.8,
+   "transition": "defocus",
+   "bg": {
+    "type": "aurora"
+   },
+   "person": {
+    "hide": true
+   },
+   "layers": [
+    {
+     "type": "stack",
+     "y": 0.13,
+     "lines": [
+      {
+       "text": "One phone.",
+       "size": 88
+      }
+     ]
+    },
+    {
+     "type": "device",
+     "src": "photos/1.jpg",
+     "w": 0.5,
+     "y": 0.55,
+     "at": 0.15,
+     "tilt": {
+      "rx": 12,
+      "ry": -24,
+      "rz": 5,
+      "from": {
+       "ry": 34
+      }
+     }
+    }
+   ]
+  },
+  {
+   "start": 4.8,
+   "end": 7,
+   "transition": "CrossZoom",
+   "bg": {
+    "type": "solid",
+    "color": "#050507"
+   },
+   "person": {
+    "hide": true
+   },
+   "layers": [
+    {
+     "type": "tile",
+     "icon": "bot",
+     "py": 0.42,
+     "at": 0.1
+    },
+    {
+     "type": "stack",
+     "y": 0.68,
+     "at": 0.5,
+     "lines": [
+      {
+       "text": "Works while you sleep.",
+       "size": 84
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "end": 9.2,
+   "transition": "defocus",
+   "bg": {
+    "type": "aurora"
+   },
+   "person": {
+    "hide": true
+   },
+   "layers": [
+    {
+     "type": "toggles",
+     "items": [
+      "Reply to messages",
+      "Take the order",
+      "Tell the kitchen"
+     ],
+     "y": 0.46,
+     "at": 0.1
+    },
+    {
+     "type": "stack",
+     "y": 0.74,
+     "at": 1.1,
+     "lines": [
+      {
+       "text": "Switch it on.",
+       "size": 96,
+       "font": "grotesk"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

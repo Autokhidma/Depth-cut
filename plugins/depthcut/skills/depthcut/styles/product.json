@@ -1,0 +1,27 @@
+{
+ "about": "Product hero. Studio light or near-black, real 3D word, one hero object, spec labels, colour from the product.",
+ "theme": {
+  "accent": "#111318",
+  "second": "#2F6BFF",
+  "glow": "#7FB0FF",
+  "light": "#FFFFFF"
+ },
+ "fonts": {
+  "word": "wide",
+  "lead": "light",
+  "accent": "italic"
+ },
+ "case": "upper",
+ "grade": "clean",
+ "vignette": 0.2,
+ "grain": 0.3,
+ "camera": {
+  "from": 1,
+  "to": 1.06
+ },
+ "layers": {
+  "image": {
+   "shadow": 1.2
+  }
+ }
+}

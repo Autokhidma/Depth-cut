@@ -1,0 +1,107 @@
+{
+ "style": "couture",
+ "clips": [
+  "main"
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.4,
+   "enter": "focus",
+   "layers": [
+    {
+     "type": "stack",
+     "depth": "behind",
+     "lines": [
+      {
+       "text": "nothing",
+       "size": 130,
+       "font": "italic"
+      },
+      {
+       "text": "generic.",
+       "size": 250,
+       "at": 0.4
+      }
+     ]
+    },
+    {
+     "type": "marks",
+     "kind": "cross",
+     "px": 0.12,
+     "py": 0.1,
+     "color": "glow",
+     "line": 2,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "start": 2.4,
+   "end": 4.8,
+   "transition": "leak",
+   "layers": [
+    {
+     "type": "stack",
+     "depth": "behind",
+     "lines": [
+      {
+       "text": "pure",
+       "size": 130,
+       "font": "italic"
+      },
+      {
+       "text": "luxury.",
+       "size": 250,
+       "at": 0.35
+      }
+     ]
+    },
+    {
+     "type": "ring",
+     "rx": 0.4,
+     "color": "glow",
+     "line": 2,
+     "y": 0.3,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "start": 4.8,
+   "end": 7,
+   "transition": "pan",
+   "bg": "studio",
+   "person": {
+    "hide": true
+   },
+   "layers": [
+    {
+     "type": "stack",
+     "y": 0.45,
+     "lines": [
+      {
+       "text": "do clients",
+       "size": 100,
+       "font": "light",
+       "color": "dark"
+      },
+      {
+       "text": "sense",
+       "size": 280,
+       "at": 0.3
+      },
+      {
+       "text": "it?",
+       "size": 90,
+       "font": "light",
+       "dx": 0.24,
+       "at": 0.6,
+       "color": "dark"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

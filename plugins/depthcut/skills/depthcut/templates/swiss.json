@@ -1,0 +1,180 @@
+{
+ "style": "bauhaus",
+ "clips": [
+  "main"
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2,
+   "bg": "paper",
+   "person": {
+    "grade": "mono",
+    "scale": 0.94,
+    "y": 1.02
+   },
+   "layers": [
+    {
+     "type": "disc",
+     "r": 0.36,
+     "y": 0.42
+    },
+    {
+     "type": "marks",
+     "kind": "micro",
+     "text": "new edit 01",
+     "px": 0.3,
+     "py": 0.12,
+     "w": 0.4,
+     "h": 0.02
+    },
+    {
+     "type": "stack",
+     "y": 0.7,
+     "at": 0.1,
+     "lines": [
+      {
+       "text": "getting good",
+       "size": 90,
+       "font": "light",
+       "color": "#ffffff"
+      },
+      {
+       "text": "at cutting",
+       "size": 150,
+       "color": "#ffffff",
+       "at": 0.3,
+       "dx": 0.04
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "end": 4,
+   "transition": "pan",
+   "bg": "paper",
+   "person": {
+    "hide": true
+   },
+   "layers": [
+    {
+     "type": "block",
+     "w": 0.44,
+     "h": 0.26,
+     "y": 0.36,
+     "radius": 0
+    },
+    {
+     "type": "image",
+     "src": "cutouts/hero.png",
+     "w": 0.62,
+     "x": 0.44,
+     "y": 0.48
+    },
+    {
+     "type": "ghost",
+     "text": "TALENT",
+     "gy": 0.97
+    },
+    {
+     "type": "stack",
+     "y": 0.62,
+     "x": 0.52,
+     "at": 0.3,
+     "lines": [
+      {
+       "text": "it's not about",
+       "size": 84,
+       "font": "light",
+       "color": "dark"
+      },
+      {
+       "text": "the talent",
+       "size": 150,
+       "color": "dark",
+       "at": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "end": 6,
+   "transition": "negative",
+   "bg": {
+    "type": "solid",
+    "color": "#060607"
+   },
+   "person": {
+    "hide": true
+   },
+   "layers": [
+    {
+     "type": "orb",
+     "py": 0.92,
+     "r": 0.34,
+     "color": "#8d8f96"
+    },
+    {
+     "type": "stack",
+     "y": 0.42,
+     "at": 0.1,
+     "lines": [
+      {
+       "text": "it's about how",
+       "size": 84,
+       "font": "light"
+      },
+      {
+       "text": "you decode",
+       "size": 160,
+       "at": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "end": 8,
+   "transition": "burst",
+   "bg": {
+    "type": "solid",
+    "color": "#060607"
+   },
+   "person": {
+    "grade": "mono"
+   },
+   "layers": [
+    {
+     "type": "ghost",
+     "text": "ing in your own",
+     "rows": 2,
+     "gy": 0.8,
+     "color": "#4a4b50",
+     "blur": 0
+    },
+    {
+     "type": "stack",
+     "y": 0.2,
+     "at": 0.2,
+     "lines": [
+      {
+       "text": "in your own",
+       "size": 80,
+       "font": "light"
+      },
+      {
+       "text": "voice",
+       "size": 190,
+       "at": 0.35
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "about": "Luxury talking head / real estate agent. Darkened scene, bright person, big lowercase word behind the head, glowing ribbon, glass cards.",
+ "theme": {
+  "accent": "#4FA8F0",
+  "second": "#0E2A47",
+  "glow": "#58B7FF",
+  "light": "#FFFFFF"
+ },
+ "fonts": {
+  "word": "grotesk",
+  "lead": "light",
+  "accent": "italic"
+ },
+ "case": "lower",
+ "grade": "luxe",
+ "lift": "brightness(1.06) contrast(1.03)",
+ "flash": true,
+ "vignette": 0.3,
+ "grain": 0.35,
+ "camera": {
+  "from": 1,
+  "to": 1.05,
+  "focus": "head"
+ },
+ "layers": {
+  "word": {
+   "alpha": 0.94,
+   "letters": "slide"
+  },
+  "ribbon": {
+   "color": "glow"
+  }
+ }
+}

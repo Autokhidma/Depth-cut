@@ -1,0 +1,256 @@
+{
+ "style": "vox",
+ "voice": "voice.wav",
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.4,
+   "bg": {
+    "type": "paper",
+    "floor": "second"
+   },
+   "layers": [
+    {
+     "type": "word",
+     "text": "Everyone",
+     "y": 0.24,
+     "at": 0.1
+    },
+    {
+     "type": "disc",
+     "r": 0.34,
+     "y": 0.5,
+     "at": 0.2
+    },
+    {
+     "type": "object3d",
+     "src": "hero",
+     "w": 0.72,
+     "y": 0.5,
+     "at": 0.05
+    },
+    {
+     "type": "ring",
+     "rx": 0.44,
+     "ry": 0.15,
+     "y": 0.5,
+     "color": "dark",
+     "line": 3,
+     "rotate": -10,
+     "at": 0.5
+    },
+    {
+     "type": "script",
+     "text": "can make a video",
+     "y": 0.78,
+     "color": "#F7F5F0",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "start": 2.4,
+   "end": 4.6,
+   "transition": "zoom",
+   "transitionOptions": {
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "bg": {
+    "type": "paper"
+   },
+   "layers": [
+    {
+     "type": "word",
+     "text": "Few",
+     "lead": "almost a",
+     "y": 0.24,
+     "at": 0.15
+    },
+    {
+     "type": "block",
+     "w": 0.36,
+     "h": 0.1,
+     "y": 0.7,
+     "depth3d": 26,
+     "at": 0.2
+    },
+    {
+     "type": "object3d",
+     "src": "second",
+     "w": 0.6,
+     "y": 0.52,
+     "at": 0.3
+    },
+    {
+     "type": "object3d",
+     "src": "third",
+     "w": 0.26,
+     "orbit": {
+      "rx": 0.38,
+      "ry": 0.05,
+      "speed": 1.6
+     },
+     "y": 0.5,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "start": 4.6,
+   "end": 6.8,
+   "transition": "tear",
+   "bg": {
+    "type": "solid",
+    "color": "second"
+   },
+   "layers": [
+    {
+     "type": "word",
+     "text": "Detail",
+     "y": 0.22,
+     "color": "#F7F5F0",
+     "at": 0.1
+    },
+    {
+     "type": "image",
+     "src": "cutouts/hero.png",
+     "look": "halftone",
+     "w": 0.62,
+     "y": 0.56,
+     "at": 0.2
+    },
+    {
+     "type": "scribble",
+     "x": 0.5,
+     "y": 0.56,
+     "rx": 0.36,
+     "ry": 0.2,
+     "color": "glow",
+     "at": 0.7
+    },
+    {
+     "type": "arrow",
+     "from": [
+      0.16,
+      0.86
+     ],
+     "to": [
+      0.3,
+      0.72
+     ],
+     "color": "#F7F5F0",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "start": 6.8,
+   "end": 9,
+   "transition": "carrier",
+   "transitionOptions": {
+    "image": "cutouts/hero.png",
+    "size": 0.34,
+    "angle": -55
+   },
+   "bg": {
+    "type": "paper"
+   },
+   "layers": [
+    {
+     "type": "chart",
+     "kind": "bars",
+     "panel": false,
+     "values": [
+      3,
+      5,
+      4,
+      8,
+      10
+     ],
+     "w": 0.9,
+     "h": 0.34,
+     "y": 0.6,
+     "color": "accent",
+     "at": 0.1,
+     "colors": [
+      "second",
+      "accent",
+      "second",
+      "accent",
+      "second"
+     ]
+    },
+    {
+     "type": "word",
+     "text": "Rhythm",
+     "y": 0.2,
+     "at": 0.2
+    },
+    {
+     "type": "object3d",
+     "src": "third",
+     "w": 0.24,
+     "x": 0.8,
+     "y": 0.38,
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "end": 11,
+   "transition": "gl:PaperTear",
+   "bg": {
+    "type": "paper",
+    "color": "#D7262B"
+   },
+   "layers": [
+    {
+     "type": "slab",
+     "text": "Skill",
+     "y": 0.36,
+     "color": "#F7F5F0",
+     "side": "#7d1013",
+     "font": "condensed",
+     "size": 480,
+     "at": 0.15,
+     "thick": 110,
+     "tilt": {
+      "rx": 8,
+      "ry": -24,
+      "from": {
+       "ry": 70
+      }
+     }
+    },
+    {
+     "type": "object3d",
+     "src": "hero",
+     "w": 0.34,
+     "x": 0.2,
+     "y": 0.66,
+     "at": 0.5
+    },
+    {
+     "type": "object3d",
+     "src": "second",
+     "w": 0.34,
+     "x": 0.52,
+     "y": 0.7,
+     "at": 0.65
+    },
+    {
+     "type": "object3d",
+     "src": "third",
+     "w": 0.34,
+     "x": 0.82,
+     "y": 0.65,
+     "at": 0.8
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "style": "editorial",
+ "clips": [
+  "main"
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.4,
+   "bg": "linen",
+   "enter": "focus",
+   "person": {
+    "scale": 0.92,
+    "y": 1.03,
+    "grade": "mono"
+   },
+   "layers": [
+    {
+     "type": "ghost",
+     "text": "RECIPE",
+     "gy": 0.13,
+     "strength": 0.1
+    },
+    {
+     "type": "marks",
+     "kind": "cross",
+     "px": 0.87,
+     "py": 0.16,
+     "line": 2
+    },
+    {
+     "type": "stack",
+     "y": 0.25,
+     "lines": [
+      {
+       "text": "He never followed a",
+       "size": 62
+      },
+      {
+       "text": "recipe",
+       "size": 210,
+       "color": "accent",
+       "at": 0.45,
+       "handles": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 2.4,
+   "end": 4.8,
+   "transition": "burst",
+   "bg": "linen",
+   "person": {
+    "hide": true
+   },
+   "layers": [
+    {
+     "type": "image",
+     "src": "cutouts/product.png",
+     "w": 0.36,
+     "y": 0.48,
+     "look": "spot",
+     "keep": "#8a1c20"
+    },
+    {
+     "type": "marks",
+     "kind": "dotring",
+     "py": 0.48,
+     "w": 0.8
+    },
+    {
+     "type": "stack",
+     "y": 0.13,
+     "at": 0.2,
+     "lines": [
+      {
+       "text": "Fire was",
+       "size": 70
+      }
+     ]
+    },
+    {
+     "type": "stack",
+     "y": 0.8,
+     "at": 0.8,
+     "lines": [
+      {
+       "text": "his oldest ally",
+       "size": 110,
+       "font": "romanitalic",
+       "color": "accent",
+       "under": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 4.8,
+   "end": 7,
+   "transition": "pan",
+   "bg": "linen",
+   "person": {
+    "hide": true
+   },
+   "layers": [
+    {
+     "type": "flick",
+     "images": [
+      "photos/1.jpg",
+      "photos/2.jpg",
+      "photos/3.jpg",
+      "photos/4.jpg"
+     ],
+     "look": "mono",
+     "w": 0.66,
+     "ratio": 0.8,
+     "y": 0.44,
+     "radius": 6,
+     "rate": 9
+    },
+    {
+     "type": "stack",
+     "y": 0.72,
+     "at": 0.35,
+     "lines": [
+      {
+       "text": "Food wasn't his",
+       "size": 64
+      },
+      {
+       "text": "business",
+       "size": 170,
+       "box": true,
+       "at": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "end": 9.4,
+   "transition": "negative",
+   "bg": "linen",
+   "person": {
+    "hide": true
+   },
+   "layers": [
+    {
+     "type": "marks",
+     "kind": "corners",
+     "w": 0.84,
+     "h": 0.66,
+     "py": 0.47
+    },
+    {
+     "type": "cover",
+     "title": "MASTER",
+     "src": "photos/1.jpg",
+     "lines": [
+      "The kitchen issue"
+     ],
+     "w": 0.58,
+     "y": 0.46
+    },
+    {
+     "type": "stack",
+     "y": 0.8,
+     "at": 0.5,
+     "lines": [
+      {
+       "text": "Every kitchen still talks about it",
+       "size": 58
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

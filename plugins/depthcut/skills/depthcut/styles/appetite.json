@@ -1,0 +1,36 @@
+{
+ "about": "Food and restaurants. Warm, saturated, chunky type behind the plate, price bursts, crumbs and steam.",
+ "theme": {
+  "accent": "#FF5A1F",
+  "second": "#7A1E0E",
+  "glow": "#FFC23C",
+  "light": "#FFF6E6",
+  "paper": "#FFE9C9",
+  "dark": "#2A0F07",
+  "bgA": "#7A1E0E",
+  "bgB": "#E2491B"
+ },
+ "fonts": {
+  "word": "condensed",
+  "lead": "marker",
+  "accent": "marker",
+  "arabic": "lalezar"
+ },
+ "case": "upper",
+ "grade": "food",
+ "vignette": 0.25,
+ "grain": 0.3,
+ "camera": {
+  "from": 1,
+  "to": 1.08
+ },
+ "layers": {
+  "word": {
+   "color": "light",
+   "stretch": 1.1
+  },
+  "image": {
+   "sticker": 0
+  }
+ }
+}

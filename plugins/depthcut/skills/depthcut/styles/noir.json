@@ -1,0 +1,36 @@
+{
+ "about": "Podcast / authority. Dark room, tall metallic caps behind the head, tiny caps captions, italic serif accent, back light.",
+ "theme": {
+  "accent": "#7FD6FF",
+  "second": "#1C2530",
+  "glow": "#BFE9FF",
+  "light": "#F2F4F7"
+ },
+ "fonts": {
+  "word": "condensed",
+  "lead": "body",
+  "accent": "italic"
+ },
+ "case": "upper",
+ "grade": "noir",
+ "lift": "contrast(1.05)",
+ "flash": false,
+ "captions": "caps",
+ "vignette": 0.42,
+ "grain": 0.6,
+ "camera": {
+  "from": 1.02,
+  "to": 1.09,
+  "focus": "head"
+ },
+ "person": {
+  "backlight": "glow",
+  "backlightAlpha": 0.28
+ },
+ "layers": {
+  "word": {
+   "color": "chrome",
+   "stretch": 1.12
+  }
+ }
+}

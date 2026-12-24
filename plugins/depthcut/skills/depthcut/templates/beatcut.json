@@ -1,0 +1,113 @@
+{
+ "style": "night",
+ "music": "music.mp3",
+ "musicVolume": 0.8,
+ "sfxVolume": 0.35,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 1.07,
+   "clip": "a",
+   "layers": [
+    {
+     "type": "word",
+     "text": "what I do",
+     "y": 0.3,
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "start": 1.07,
+   "end": 2.14,
+   "clip": "b",
+   "layers": [
+    {
+     "type": "script",
+     "text": "Best",
+     "y": 0.45,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "start": 2.14,
+   "end": 2.68,
+   "clip": "c",
+   "in": 0
+  },
+  {
+   "start": 2.68,
+   "end": 3.75,
+   "clip": "a",
+   "in": 1.5,
+   "transition": "flash",
+   "layers": [
+    {
+     "type": "word",
+     "text": "every",
+     "y": 0.36,
+     "at": 0
+    },
+    {
+     "type": "script",
+     "text": "Night",
+     "y": 0.47,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "start": 3.75,
+   "end": 4.82,
+   "clip": "b",
+   "in": 1.2,
+   "speed": {
+    "ramp": [
+     [
+      0,
+      4
+     ],
+     [
+      0.6,
+      0.7
+     ],
+     [
+      1,
+      0.7
+     ]
+    ]
+   },
+   "layers": [
+    {
+     "type": "word",
+     "text": "until it works",
+     "y": 0.42,
+     "at": 0.05,
+     "letters": "none"
+    }
+   ]
+  },
+  {
+   "start": 4.82,
+   "end": 6.96,
+   "clip": "c",
+   "in": 0.6,
+   "transition": "LightStreaks",
+   "transitionTime": 0.4,
+   "overlay": [
+    "leak",
+    "bars"
+   ],
+   "layers": [
+    {
+     "type": "script",
+     "text": "Again",
+     "y": 0.45,
+     "size": 340,
+     "at": 0.1
+    }
+   ]
+  }
+ ]
+}

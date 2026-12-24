@@ -1,0 +1,47 @@
+{
+ "about": "Paper collage explainer. Red + green on off-white, cut-out objects with white edges, animated on 12 frames per second.",
+ "theme": {
+  "accent": "#D7262B",
+  "second": "#0B5D43",
+  "glow": "#F2B632",
+  "light": "#1A1714",
+  "paper": "#ECE8DF",
+  "dark": "#1A1714"
+ },
+ "fonts": {
+  "word": "condensed",
+  "lead": "light",
+  "accent": "italic",
+  "arabic": "lalezar"
+ },
+ "step": 12,
+ "vignette": 0.2,
+ "grain": 0.5,
+ "ui": "light",
+ "camera": {
+  "from": 1,
+  "to": 1.05
+ },
+ "layers": {
+  "word": {
+   "stretch": 1.25,
+   "letters": "rise",
+   "leadColor": "dark"
+  },
+  "image": {
+   "sticker": 12
+  },
+  "script": {
+   "color": "dark"
+  },
+  "text": {
+   "color": "dark"
+  },
+  "arrow": {
+   "color": "dark"
+  },
+  "disc": {
+   "torn": true
+  }
+ }
+}

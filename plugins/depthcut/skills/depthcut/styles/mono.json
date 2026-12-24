@@ -1,0 +1,35 @@
+{
+ "about": "Black and white mind-game look. Halftone objects, white beam, thin lines.",
+ "theme": {
+  "accent": "#111111",
+  "second": "#8B8B8B",
+  "glow": "#FFFFFF",
+  "light": "#111111",
+  "paper": "#D9D7D2",
+  "dark": "#111111"
+ },
+ "fonts": {
+  "word": "grotesk",
+  "lead": "light",
+  "accent": "light"
+ },
+ "case": "lower",
+ "grade": "mono",
+ "vignette": 0.35,
+ "grain": 0.8,
+ "ui": "light",
+ "layers": {
+  "image": {
+   "look": "halftone"
+  },
+  "script": {
+   "color": "dark"
+  },
+  "text": {
+   "color": "dark"
+  },
+  "word": {
+   "leadColor": "dark"
+  }
+ }
+}

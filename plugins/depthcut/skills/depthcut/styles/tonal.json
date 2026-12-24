@@ -1,0 +1,49 @@
+{
+ "about": "One-room, one-colour. The words are painted in a colour taken from the room itself, heavy italic behind the head, photo cards with name tags, lights-on opening.",
+ "theme": {
+  "accent": "#A8482B",
+  "second": "#6E2F1D",
+  "glow": "#E8A27F",
+  "light": "#FFF6EC",
+  "dark": "#2A1710",
+  "paper": "#F3E6D8"
+ },
+ "fonts": {
+  "word": "bolditalic",
+  "lead": "light",
+  "accent": "bolditalic",
+  "caption": "light"
+ },
+ "grade": "clean",
+ "flash": false,
+ "ui": "light",
+ "vignette": 0.12,
+ "grain": 0.25,
+ "captions": "soft",
+ "camera": {
+  "from": 1,
+  "to": 1.05,
+  "focus": "head"
+ },
+ "layers": {
+  "word": {
+   "letters": "slide",
+   "stretch": 1,
+   "sparks": "pixels"
+  },
+  "stack": {
+   "gap": -0.05
+  },
+  "tagcard": {
+   "color": "accent"
+  },
+  "captions": {
+   "highlight": "glow"
+  }
+ },
+ "sfx": {
+  "word": "tap",
+  "tagcard": "pop",
+  "stack": "tap"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "about": "Comic energy. Bold words bent around the head, quick location changes.",
+ "theme": {
+  "accent": "#4A9FE8",
+  "second": "#D92B2B",
+  "glow": "#FFD23F",
+  "light": "#FFFFFF"
+ },
+ "fonts": {
+  "word": "grotesk",
+  "lead": "grotesk",
+  "accent": "grotesk"
+ },
+ "grade": "punch",
+ "vignette": 0.25,
+ "grain": 0.3,
+ "camera": {
+  "from": 1,
+  "to": 1.06,
+  "focus": "head"
+ }
+}
