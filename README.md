@@ -213,4 +213,4 @@ DepthCut comes with rules it follows on every edit. No invented testimonials, pr
 
 DepthCut stands on open work: three.js, gl-transitions, vysmo, PixiJS filters, Lucide, Robust Video Matting, Depth Anything, MediaPipe, sherpa-onnx and many type and sound authors. Every part and its licence is listed in [CREDITS.md](CREDITS.md).
 
-The people on this page come from [Intel's sample videos](https://github.com/intel-iot-devkit/sample-videos) (CC BY 4.0, edited here). They have no connection with DepthCut. The house and all other pictures were made for this project.
+The people on this page come from [Intel's sample videos](https://github.com/intel-iot-devkit/sample-videos) (CC BY 4.0, edited here). They have no connection with DepthCut. The avocado, bottle and camera are free [Khronos sample models](https://github.com/KhronosGroup/glTF-Sample-Assets) (CC0). The house, the maps and the rest were made for this project.
