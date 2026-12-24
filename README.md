@@ -94,17 +94,7 @@ Then get the tools it draws with. You can ask Claude to do this for you: *"set u
 
 You can also just drop a video in the chat and say *"edit this with DepthCut"*.
 
-```mermaid
-flowchart LR
-  A([Your clip]) --> B[Studies it<br/>light, sound, speech,<br/>best hook, bad takes]
-  B --> C[Shows 3 looks<br/>on your own picture]
-  C --> D[Asks<br/>10 questions]
-  D --> E[Cuts and<br/>designs]
-  E --> F[Checks itself<br/>hidden words, covered faces,<br/>dead time]
-  F --> G([Finished video])
-  G --> H[You adjust it<br/>on a preview page]
-  H --> E
-```
+<p align="center"><img src="docs/media/flow.webp" width="100%" alt="Your clip, it studies it, 3 looks, 10 questions, cut and design, finished video"></p>
 
 | Command | What you get |
 |---|---|
